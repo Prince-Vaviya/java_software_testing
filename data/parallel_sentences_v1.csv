@@ -1,0 +1,121 @@
+﻿sentence_id,domain,intent_category,language,language_code,sentence,validation_status
+P001,Government,Enquiry,English,en,How can I check whether I am eligible for the PM-KISAN scheme?,pending_manual_review
+P001,Government,Enquiry,Hindi,hi,मैं कैसे पता कर सकता हूँ कि मैं पीएम-किसान योजना के लिए पात्र हूँ या नहीं?,pending_manual_review
+P001,Government,Enquiry,Gujarati,gu,હું કેવી રીતે જાણી શકું કે હું પીએમ-કિસાન યોજના માટે પાત્ર છું કે નહીં?,pending_manual_review
+P001,Government,Enquiry,Marathi,mr,मी पीएम-किसान योजनेसाठी पात्र आहे की नाही हे कसे तपासू शकतो?,pending_manual_review
+P002,Government,Enquiry,English,en,What documents do I need to apply for an Ayushman Bharat health card?,pending_manual_review
+P002,Government,Enquiry,Hindi,hi,आयुष्मान भारत स्वास्थ्य कार्ड के लिए आवेदन करने हेतु मुझे कौन से दस्तावेज़ चाहिए?,pending_manual_review
+P002,Government,Enquiry,Gujarati,gu,આયુષ્માન ભારત હેલ્થ કાર્ડ માટે અરજી કરવા મારે કયા દસ્તાવેજોની જરૂર છે?,pending_manual_review
+P002,Government,Enquiry,Marathi,mr,आयुष्मान भारत आरोग्य कार्डसाठी अर्ज करण्यासाठी मला कोणती कागदपत्रे लागतील?,pending_manual_review
+P003,Government,Enquiry,English,en,I applied for a government scholarship last month. How can I check its status?,pending_manual_review
+P003,Government,Enquiry,Hindi,hi,मैंने पिछले महीने सरकारी छात्रवृत्ति के लिए आवेदन किया था। मैं उसका स्टेटस कैसे चेक कर सकता हूँ?,pending_manual_review
+P003,Government,Enquiry,Gujarati,gu,મેં ગયા મહિને સરકારી શિષ્યવૃત્તિ માટે અરજી કરી હતી. હું તેની સ્થિતિ કેવી રીતે તપાસી શકું?,pending_manual_review
+P003,Government,Enquiry,Marathi,mr,मी गेल्या महिन्यात सरकारी शिष्यवृत्तीसाठी अर्ज केला होता. मी त्याची स्थिती कशी तपासू शकतो?,pending_manual_review
+P004,Government,Complaint,English,en,"My subsidy was approved, but the money has not been credited to my bank account.",pending_manual_review
+P004,Government,Complaint,Hindi,hi,"मेरी सब्सिडी मंजूर हो गई है, लेकिन पैसे अभी तक मेरे बैंक खाते में जमा नहीं हुए हैं।",pending_manual_review
+P004,Government,Complaint,Gujarati,gu,"મારી સબસિડી મંજૂર થઈ ગઈ છે, પરંતુ પૈસા હજી સુધી મારા બેંક ખાતામાં જમા થયા નથી.",pending_manual_review
+P004,Government,Complaint,Marathi,mr,"माझे अनुदान मंजूर झाले आहे, पण पैसे अजून माझ्या बँक खात्यात जमा झालेले नाहीत.",pending_manual_review
+P005,Government,Office lookup,English,en,Which government office should I visit to apply for an old-age pension?,pending_manual_review
+P005,Government,Office lookup,Hindi,hi,वृद्धावस्था पेंशन के लिए आवेदन करने हेतु मुझे किस सरकारी कार्यालय में जाना चाहिए?,pending_manual_review
+P005,Government,Office lookup,Gujarati,gu,વૃદ્ધાવસ્થા પેન્શન માટે અરજી કરવા મારે કઈ સરકારી કચેરીમાં જવું જોઈએ?,pending_manual_review
+P005,Government,Office lookup,Marathi,mr,वृद्धापकाळ निवृत्तीवेतनासाठी अर्ज करण्यासाठी मी कोणत्या सरकारी कार्यालयात जावे?,pending_manual_review
+P006,Banking,Complaint,English,en,"Money was deducted from my bank account, but the UPI transaction failed.",pending_manual_review
+P006,Banking,Complaint,Hindi,hi,"मेरे बैंक खाते से पैसे कट गए, लेकिन यूपीआई लेनदेन विफल हो गया।",pending_manual_review
+P006,Banking,Complaint,Gujarati,gu,"મારા બેંક ખાતામાંથી પૈસા કપાઈ ગયા, પરંતુ યુપીઆઈ વ્યવહાર નિષ્ફળ ગયો.",pending_manual_review
+P006,Banking,Complaint,Marathi,mr,"माझ्या बँक खात्यातून पैसे कापले गेले, पण यूपीआय व्यवहार अयशस्वी झाला.",pending_manual_review
+P007,Banking,Enquiry,English,en,I have not received my refund for a failed online payment. When will I get it?,pending_manual_review
+P007,Banking,Enquiry,Hindi,hi,मुझे असफल ऑनलाइन भुगतान का रिफंड नहीं मिला है। मुझे यह कब मिलेगा?,pending_manual_review
+P007,Banking,Enquiry,Gujarati,gu,નિષ્ફળ થયેલી ઑનલાઇન ચુકવણીનું રિફંડ મને મળ્યું નથી. તે મને ક્યારે મળશે?,pending_manual_review
+P007,Banking,Enquiry,Marathi,mr,अयशस्वी ऑनलाइन पेमेंटचा परतावा मला मिळालेला नाही. तो मला कधी मिळेल?,pending_manual_review
+P008,Banking,Enquiry,English,en,How can I update my mobile number linked to my bank account?,pending_manual_review
+P008,Banking,Enquiry,Hindi,hi,मैं अपने बैंक खाते से जुड़ा मोबाइल नंबर कैसे अपडेट कर सकता हूँ?,pending_manual_review
+P008,Banking,Enquiry,Gujarati,gu,મારા બેંક ખાતા સાથે જોડાયેલો મોબાઇલ નંબર હું કેવી રીતે અપડેટ કરી શકું?,pending_manual_review
+P008,Banking,Enquiry,Marathi,mr,माझ्या बँक खात्याशी जोडलेला मोबाईल क्रमांक मी कसा अपडेट करू शकतो?,pending_manual_review
+P009,Banking,Complaint,English,en,There is a transaction in my bank statement that I do not recognise.,pending_manual_review
+P009,Banking,Complaint,Hindi,hi,मेरे बैंक स्टेटमेंट में एक ऐसा लेनदेन दिख रहा है जिसे मैं पहचानता नहीं हूँ।,pending_manual_review
+P009,Banking,Complaint,Gujarati,gu,મારા બેંક સ્ટેટમેન્ટમાં એક એવો વ્યવહાર દેખાય છે જેને હું ઓળખતો નથી.,pending_manual_review
+P009,Banking,Complaint,Marathi,mr,माझ्या बँक स्टेटमेंटमध्ये एक असा व्यवहार दिसत आहे जो माझ्या ओळखीचा नाही.,pending_manual_review
+P010,Banking,Office lookup,English,en,Where can I find the nearest branch of my bank?,pending_manual_review
+P010,Banking,Office lookup,Hindi,hi,मुझे अपने बैंक की सबसे नज़दीकी शाखा कहाँ मिलेगी?,pending_manual_review
+P010,Banking,Office lookup,Gujarati,gu,મને મારી બેંકની સૌથી નજીકની શાખા ક્યાં મળશે?,pending_manual_review
+P010,Banking,Office lookup,Marathi,mr,मला माझ्या बँकेची सर्वात जवळची शाखा कुठे मिळेल?,pending_manual_review
+P011,Healthcare,Enquiry,English,en,How can I book an appointment with a doctor at a government hospital?,pending_manual_review
+P011,Healthcare,Enquiry,Hindi,hi,सरकारी अस्पताल में डॉक्टर से मिलने के लिए मैं अपॉइंटमेंट कैसे बुक कर सकता हूँ?,pending_manual_review
+P011,Healthcare,Enquiry,Gujarati,gu,સરકારી હોસ્પિટલમાં ડૉક્ટરને મળવા માટે હું એપોઇન્ટમેન્ટ કેવી રીતે બુક કરી શકું?,pending_manual_review
+P011,Healthcare,Enquiry,Marathi,mr,सरकारी रुग्णालयात डॉक्टरांची भेट घेण्यासाठी मी अपॉइंटमेंट कशी बुक करू शकतो?,pending_manual_review
+P012,Healthcare,Complaint,English,en,My health insurance claim has been pending for more than two weeks.,pending_manual_review
+P012,Healthcare,Complaint,Hindi,hi,मेरा स्वास्थ्य बीमा क्लेम दो सप्ताह से अधिक समय से लंबित है।,pending_manual_review
+P012,Healthcare,Complaint,Gujarati,gu,મારો હેલ્થ ઇન્શ્યોરન્સ ક્લેમ બે અઠવાડિયાથી વધુ સમયથી પેન્ડિંગ છે.,pending_manual_review
+P012,Healthcare,Complaint,Marathi,mr,माझा आरोग्य विम्याचा दावा दोन आठवड्यांपेक्षा जास्त काळ प्रलंबित आहे.,pending_manual_review
+P013,Healthcare,Enquiry,English,en,Is this medicine available at the nearest government pharmacy?,pending_manual_review
+P013,Healthcare,Enquiry,Hindi,hi,क्या यह दवा नज़दीकी सरकारी दवा की दुकान पर उपलब्ध है?,pending_manual_review
+P013,Healthcare,Enquiry,Gujarati,gu,શું આ દવા નજીકની સરકારી દવાની દુકાનમાં ઉપલબ્ધ છે?,pending_manual_review
+P013,Healthcare,Enquiry,Marathi,mr,हे औषध जवळच्या सरकारी औषधालयात उपलब्ध आहे का?,pending_manual_review
+P014,Healthcare,Complaint,English,en,My medical test report is not available on the hospital website.,pending_manual_review
+P014,Healthcare,Complaint,Hindi,hi,मेरी मेडिकल जांच की रिपोर्ट अस्पताल की वेबसाइट पर उपलब्ध नहीं है।,pending_manual_review
+P014,Healthcare,Complaint,Gujarati,gu,મારો મેડિકલ ટેસ્ટ રિપોર્ટ હોસ્પિટલની વેબસાઇટ પર ઉપલબ્ધ નથી.,pending_manual_review
+P014,Healthcare,Complaint,Marathi,mr,माझा वैद्यकीय तपासणीचा अहवाल रुग्णालयाच्या वेबसाइटवर उपलब्ध नाही.,pending_manual_review
+P015,Healthcare,Office lookup,English,en,Where is the health insurance help desk in this hospital?,pending_manual_review
+P015,Healthcare,Office lookup,Hindi,hi,इस अस्पताल में स्वास्थ्य बीमा सहायता केंद्र कहाँ है?,pending_manual_review
+P015,Healthcare,Office lookup,Gujarati,gu,આ હોસ્પિટલમાં હેલ્થ ઇન્શ્યોરન્સ સહાય કેન્દ્ર ક્યાં છે?,pending_manual_review
+P015,Healthcare,Office lookup,Marathi,mr,या रुग्णालयात आरोग्य विमा मदत केंद्र कुठे आहे?,pending_manual_review
+P016,Education,Enquiry,English,en,When will the university admission applications open for the next academic year?,pending_manual_review
+P016,Education,Enquiry,Hindi,hi,अगले शैक्षणिक वर्ष के लिए विश्वविद्यालय में प्रवेश के आवेदन कब शुरू होंगे?,pending_manual_review
+P016,Education,Enquiry,Gujarati,gu,આગામી શૈક્ષણિક વર્ષ માટે યુનિવર્સિટીમાં પ્રવેશની અરજીઓ ક્યારે શરૂ થશે?,pending_manual_review
+P016,Education,Enquiry,Marathi,mr,पुढील शैक्षणिक वर्षासाठी विद्यापीठाच्या प्रवेश अर्जांची प्रक्रिया कधी सुरू होईल?,pending_manual_review
+P017,Education,Complaint,English,en,My examination result is showing as withheld. Whom should I contact?,pending_manual_review
+P017,Education,Complaint,Hindi,hi,मेरा परीक्षा परिणाम रोका हुआ दिख रहा है। मुझे किससे संपर्क करना चाहिए?,pending_manual_review
+P017,Education,Complaint,Gujarati,gu,મારું પરીક્ષાનું પરિણામ અટકાવેલું બતાવે છે. મારે કોનો સંપર્ક કરવો જોઈએ?,pending_manual_review
+P017,Education,Complaint,Marathi,mr,माझा परीक्षेचा निकाल रोखून धरल्याचे दिसत आहे. मी कोणाशी संपर्क साधावा?,pending_manual_review
+P018,Education,Complaint,English,en,"My scholarship application was rejected, but I have not been told the reason.",pending_manual_review
+P018,Education,Complaint,Hindi,hi,"मेरा छात्रवृत्ति आवेदन अस्वीकार कर दिया गया है, लेकिन मुझे कारण नहीं बताया गया।",pending_manual_review
+P018,Education,Complaint,Gujarati,gu,"મારી શિષ્યવૃત્તિની અરજી નકારી કાઢવામાં આવી છે, પરંતુ મને તેનું કારણ જણાવવામાં આવ્યું નથી.",pending_manual_review
+P018,Education,Complaint,Marathi,mr,"माझा शिष्यवृत्तीचा अर्ज नाकारण्यात आला आहे, पण मला त्याचे कारण सांगण्यात आलेले नाही.",pending_manual_review
+P019,Education,Enquiry,English,en,How do I register on the government employment portal?,pending_manual_review
+P019,Education,Enquiry,Hindi,hi,मैं सरकारी रोजगार पोर्टल पर पंजीकरण कैसे करूँ?,pending_manual_review
+P019,Education,Enquiry,Gujarati,gu,હું સરકારી રોજગાર પોર્ટલ પર નોંધણી કેવી રીતે કરું?,pending_manual_review
+P019,Education,Enquiry,Marathi,mr,मी सरकारी रोजगार पोर्टलवर नोंदणी कशी करू?,pending_manual_review
+P020,Education,Office lookup,English,en,Which university department handles student migration certificates?,pending_manual_review
+P020,Education,Office lookup,Hindi,hi,छात्रों के माइग्रेशन प्रमाणपत्र का काम विश्वविद्यालय का कौन सा विभाग संभालता है?,pending_manual_review
+P020,Education,Office lookup,Gujarati,gu,વિદ્યાર્થીઓના માઇગ્રેશન સર્ટિફિકેટનું કામ યુનિવર્સિટીનો કયો વિભાગ સંભાળે છે?,pending_manual_review
+P020,Education,Office lookup,Marathi,mr,विद्यार्थ्यांच्या स्थलांतर प्रमाणपत्राचे काम विद्यापीठाचा कोणता विभाग पाहतो?,pending_manual_review
+P021,Agriculture,Enquiry,English,en,How can I file an insurance claim if my crops are damaged by heavy rain?,pending_manual_review
+P021,Agriculture,Enquiry,Hindi,hi,भारी बारिश से फसल खराब होने पर मैं बीमा क्लेम कैसे दर्ज कर सकता हूँ?,pending_manual_review
+P021,Agriculture,Enquiry,Gujarati,gu,ભારે વરસાદથી પાકને નુકસાન થાય તો હું વીમાનો દાવો કેવી રીતે નોંધાવી શકું?,pending_manual_review
+P021,Agriculture,Enquiry,Marathi,mr,अतिवृष्टीमुळे पिकांचे नुकसान झाल्यास मी विम्याचा दावा कसा दाखल करू शकतो?,pending_manual_review
+P022,Agriculture,Enquiry,English,en,Where can I find the latest minimum support price for wheat?,pending_manual_review
+P022,Agriculture,Enquiry,Hindi,hi,मुझे गेहूँ का नवीनतम न्यूनतम समर्थन मूल्य कहाँ मिल सकता है?,pending_manual_review
+P022,Agriculture,Enquiry,Gujarati,gu,મને ઘઉંનો તાજેતરનો લઘુત્તમ ટેકાનો ભાવ ક્યાંથી મળી શકે?,pending_manual_review
+P022,Agriculture,Enquiry,Marathi,mr,मला गव्हाचा नवीनतम किमान आधारभूत भाव कुठे मिळू शकतो?,pending_manual_review
+P023,Agriculture,Complaint,English,en,The fertilizer subsidy is not being reflected in my purchase.,pending_manual_review
+P023,Agriculture,Complaint,Hindi,hi,मेरी खाद की खरीद में सब्सिडी का लाभ नहीं दिख रहा है।,pending_manual_review
+P023,Agriculture,Complaint,Gujarati,gu,મારી ખાતરની ખરીદીમાં સબસિડીનો લાભ દેખાતો નથી.,pending_manual_review
+P023,Agriculture,Complaint,Marathi,mr,माझ्या खत खरेदीमध्ये अनुदानाचा लाभ दिसत नाही.,pending_manual_review
+P024,Agriculture,Enquiry,English,en,What is the interest rate on a crop loan from a cooperative bank?,pending_manual_review
+P024,Agriculture,Enquiry,Hindi,hi,सहकारी बैंक से फसल ऋण लेने पर ब्याज दर कितनी है?,pending_manual_review
+P024,Agriculture,Enquiry,Gujarati,gu,સહકારી બેંકમાંથી પાક ધિરાણ લેવા પર વ્યાજ દર કેટલો છે?,pending_manual_review
+P024,Agriculture,Enquiry,Marathi,mr,सहकारी बँकेकडून पीक कर्ज घेतल्यास व्याजदर किती आहे?,pending_manual_review
+P025,Agriculture,Office lookup,English,en,Where should I go to report crop damage and request an inspection?,pending_manual_review
+P025,Agriculture,Office lookup,Hindi,hi,फसल के नुकसान की सूचना देने और निरीक्षण का अनुरोध करने के लिए मुझे कहाँ जाना चाहिए?,pending_manual_review
+P025,Agriculture,Office lookup,Gujarati,gu,પાકના નુકસાનની જાણ કરવા અને તપાસની વિનંતી કરવા માટે મારે ક્યાં જવું જોઈએ?,pending_manual_review
+P025,Agriculture,Office lookup,Marathi,mr,पिकांच्या नुकसानीची माहिती देण्यासाठी आणि पाहणीची विनंती करण्यासाठी मी कुठे जावे?,pending_manual_review
+P026,Civic services,Enquiry,English,en,How can I update the address on my Aadhaar card?,pending_manual_review
+P026,Civic services,Enquiry,Hindi,hi,मैं अपने आधार कार्ड पर पता कैसे अपडेट कर सकता हूँ?,pending_manual_review
+P026,Civic services,Enquiry,Gujarati,gu,હું મારા આધાર કાર્ડમાં સરનામું કેવી રીતે અપડેટ કરી શકું?,pending_manual_review
+P026,Civic services,Enquiry,Marathi,mr,मी माझ्या आधार कार्डवरील पत्ता कसा अपडेट करू शकतो?,pending_manual_review
+P027,Civic services,Enquiry,English,en,How can I apply for a birth certificate online?,pending_manual_review
+P027,Civic services,Enquiry,Hindi,hi,मैं जन्म प्रमाणपत्र के लिए ऑनलाइन आवेदन कैसे कर सकता हूँ?,pending_manual_review
+P027,Civic services,Enquiry,Gujarati,gu,હું જન્મ પ્રમાણપત્ર માટે ઑનલાઇન અરજી કેવી રીતે કરી શકું?,pending_manual_review
+P027,Civic services,Enquiry,Marathi,mr,मी जन्म प्रमाणपत्रासाठी ऑनलाइन अर्ज कसा करू शकतो?,pending_manual_review
+P028,Civic services,Complaint,English,en,My electricity bill is much higher than usual this month.,pending_manual_review
+P028,Civic services,Complaint,Hindi,hi,इस महीने मेरा बिजली का बिल सामान्य से बहुत अधिक आया है।,pending_manual_review
+P028,Civic services,Complaint,Gujarati,gu,આ મહિને મારું વીજળીનું બિલ સામાન્ય કરતાં ઘણું વધારે આવ્યું છે.,pending_manual_review
+P028,Civic services,Complaint,Marathi,mr,या महिन्यात माझे वीज बिल नेहमीपेक्षा खूप जास्त आले आहे.,pending_manual_review
+P029,Civic services,Office lookup,English,en,Where can I apply for a new ration card?,pending_manual_review
+P029,Civic services,Office lookup,Hindi,hi,मैं नए राशन कार्ड के लिए कहाँ आवेदन कर सकता हूँ?,pending_manual_review
+P029,Civic services,Office lookup,Gujarati,gu,હું નવા રેશન કાર્ડ માટે ક્યાં અરજી કરી શકું?,pending_manual_review
+P029,Civic services,Office lookup,Marathi,mr,मी नवीन रेशन कार्डसाठी कुठे अर्ज करू शकतो?,pending_manual_review
+P030,Civic services,Complaint,English,en,The garbage has not been collected from my street for the past three days.,pending_manual_review
+P030,Civic services,Complaint,Hindi,hi,पिछले तीन दिनों से मेरी गली से कचरा नहीं उठाया गया है।,pending_manual_review
+P030,Civic services,Complaint,Gujarati,gu,છેલ્લા ત્રણ દિવસથી મારી શેરીમાંથી કચરો ઉપાડવામાં આવ્યો નથી.,pending_manual_review
+P030,Civic services,Complaint,Marathi,mr,गेल्या तीन दिवसांपासून माझ्या रस्त्यावरून कचरा उचललेला नाही.,pending_manual_review

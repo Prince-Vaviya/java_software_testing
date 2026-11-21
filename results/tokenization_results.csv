@@ -1,0 +1,361 @@
+﻿sentence_id,domain,intent_category,language,tokenizer,sentence,char_count,byte_count,token_count,chars_per_token,bytes_per_token
+P001,Government,Enquiry,English,GPT-2 (BPE),How can I check whether I am eligible for the PM-KISAN scheme?,62,62,17,3.6470588235294117,3.6470588235294117
+P001,Government,Enquiry,English,mT5 (SentencePiece),How can I check whether I am eligible for the PM-KISAN scheme?,62,62,20,3.1,3.1
+P001,Government,Enquiry,English,mBERT (WordPiece),How can I check whether I am eligible for the PM-KISAN scheme?,62,62,17,3.6470588235294117,3.6470588235294117
+P001,Government,Enquiry,Hindi,GPT-2 (BPE),मैं कैसे पता कर सकता हूँ कि मैं पीएम-किसान योजना के लिए पात्र हूँ या नहीं?,74,188,110,0.6727272727272727,1.709090909090909
+P001,Government,Enquiry,Hindi,mT5 (SentencePiece),मैं कैसे पता कर सकता हूँ कि मैं पीएम-किसान योजना के लिए पात्र हूँ या नहीं?,74,188,31,2.3870967741935485,6.064516129032258
+P001,Government,Enquiry,Hindi,mBERT (WordPiece),मैं कैसे पता कर सकता हूँ कि मैं पीएम-किसान योजना के लिए पात्र हूँ या नहीं?,74,188,32,2.3125,5.875
+P001,Government,Enquiry,Gujarati,GPT-2 (BPE),હું કેવી રીતે જાણી શકું કે હું પીએમ-કિસાન યોજના માટે પાત્ર છું કે નહીં?,71,183,183,0.3879781420765027,1.0
+P001,Government,Enquiry,Gujarati,mT5 (SentencePiece),હું કેવી રીતે જાણી શકું કે હું પીએમ-કિસાન યોજના માટે પાત્ર છું કે નહીં?,71,183,34,2.088235294117647,5.382352941176471
+P001,Government,Enquiry,Gujarati,mBERT (WordPiece),હું કેવી રીતે જાણી શકું કે હું પીએમ-કિસાન યોજના માટે પાત્ર છું કે નહીં?,71,183,36,1.9722222222222223,5.083333333333333
+P001,Government,Enquiry,Marathi,GPT-2 (BPE),मी पीएम-किसान योजनेसाठी पात्र आहे की नाही हे कसे तपासू शकतो?,60,156,93,0.6451612903225806,1.6774193548387097
+P001,Government,Enquiry,Marathi,mT5 (SentencePiece),मी पीएम-किसान योजनेसाठी पात्र आहे की नाही हे कसे तपासू शकतो?,60,156,24,2.5,6.5
+P001,Government,Enquiry,Marathi,mBERT (WordPiece),मी पीएम-किसान योजनेसाठी पात्र आहे की नाही हे कसे तपासू शकतो?,60,156,28,2.142857142857143,5.571428571428571
+P002,Government,Enquiry,English,GPT-2 (BPE),What documents do I need to apply for an Ayushman Bharat health card?,69,69,17,4.0588235294117645,4.0588235294117645
+P002,Government,Enquiry,English,mT5 (SentencePiece),What documents do I need to apply for an Ayushman Bharat health card?,69,69,17,4.0588235294117645,4.0588235294117645
+P002,Government,Enquiry,English,mBERT (WordPiece),What documents do I need to apply for an Ayushman Bharat health card?,69,69,18,3.8333333333333335,3.8333333333333335
+P002,Government,Enquiry,Hindi,GPT-2 (BPE),आयुष्मान भारत स्वास्थ्य कार्ड के लिए आवेदन करने हेतु मुझे कौन से दस्तावेज़ चाहिए?,81,215,129,0.627906976744186,1.6666666666666667
+P002,Government,Enquiry,Hindi,mT5 (SentencePiece),आयुष्मान भारत स्वास्थ्य कार्ड के लिए आवेदन करने हेतु मुझे कौन से दस्तावेज़ चाहिए?,81,215,32,2.53125,6.71875
+P002,Government,Enquiry,Hindi,mBERT (WordPiece),आयुष्मान भारत स्वास्थ्य कार्ड के लिए आवेदन करने हेतु मुझे कौन से दस्तावेज़ चाहिए?,81,215,36,2.25,5.972222222222222
+P002,Government,Enquiry,Gujarati,GPT-2 (BPE),આયુષ્માન ભારત હેલ્થ કાર્ડ માટે અરજી કરવા મારે કયા દસ્તાવેજોની જરૂર છે?,70,186,186,0.3763440860215054,1.0
+P002,Government,Enquiry,Gujarati,mT5 (SentencePiece),આયુષ્માન ભારત હેલ્થ કાર્ડ માટે અરજી કરવા મારે કયા દસ્તાવેજોની જરૂર છે?,70,186,31,2.2580645161290325,6.0
+P002,Government,Enquiry,Gujarati,mBERT (WordPiece),આયુષ્માન ભારત હેલ્થ કાર્ડ માટે અરજી કરવા મારે કયા દસ્તાવેજોની જરૂર છે?,70,186,36,1.9444444444444444,5.166666666666667
+P002,Government,Enquiry,Marathi,GPT-2 (BPE),आयुष्मान भारत आरोग्य कार्डसाठी अर्ज करण्यासाठी मला कोणती कागदपत्रे लागतील?,74,202,120,0.6166666666666667,1.6833333333333333
+P002,Government,Enquiry,Marathi,mT5 (SentencePiece),आयुष्मान भारत आरोग्य कार्डसाठी अर्ज करण्यासाठी मला कोणती कागदपत्रे लागतील?,74,202,26,2.8461538461538463,7.769230769230769
+P002,Government,Enquiry,Marathi,mBERT (WordPiece),आयुष्मान भारत आरोग्य कार्डसाठी अर्ज करण्यासाठी मला कोणती कागदपत्रे लागतील?,74,202,32,2.3125,6.3125
+P003,Government,Enquiry,English,GPT-2 (BPE),I applied for a government scholarship last month. How can I check its status?,78,78,16,4.875,4.875
+P003,Government,Enquiry,English,mT5 (SentencePiece),I applied for a government scholarship last month. How can I check its status?,78,78,19,4.105263157894737,4.105263157894737
+P003,Government,Enquiry,English,mBERT (WordPiece),I applied for a government scholarship last month. How can I check its status?,78,78,16,4.875,4.875
+P003,Government,Enquiry,Hindi,GPT-2 (BPE),मैंने पिछले महीने सरकारी छात्रवृत्ति के लिए आवेदन किया था। मैं उसका स्टेटस कैसे चेक कर सकता हूँ?,96,252,151,0.6357615894039735,1.6688741721854305
+P003,Government,Enquiry,Hindi,mT5 (SentencePiece),मैंने पिछले महीने सरकारी छात्रवृत्ति के लिए आवेदन किया था। मैं उसका स्टेटस कैसे चेक कर सकता हूँ?,96,252,40,2.4,6.3
+P003,Government,Enquiry,Hindi,mBERT (WordPiece),मैंने पिछले महीने सरकारी छात्रवृत्ति के लिए आवेदन किया था। मैं उसका स्टेटस कैसे चेक कर सकता हूँ?,96,252,42,2.2857142857142856,6.0
+P003,Government,Enquiry,Gujarati,GPT-2 (BPE),મેં ગયા મહિને સરકારી શિષ્યવૃત્તિ માટે અરજી કરી હતી. હું તેની સ્થિતિ કેવી રીતે તપાસી શકું?,89,233,233,0.38197424892703863,1.0
+P003,Government,Enquiry,Gujarati,mT5 (SentencePiece),મેં ગયા મહિને સરકારી શિષ્યવૃત્તિ માટે અરજી કરી હતી. હું તેની સ્થિતિ કેવી રીતે તપાસી શકું?,89,233,41,2.1707317073170733,5.682926829268292
+P003,Government,Enquiry,Gujarati,mBERT (WordPiece),મેં ગયા મહિને સરકારી શિષ્યવૃત્તિ માટે અરજી કરી હતી. હું તેની સ્થિતિ કેવી રીતે તપાસી શકું?,89,233,47,1.8936170212765957,4.957446808510638
+P003,Government,Enquiry,Marathi,GPT-2 (BPE),मी गेल्या महिन्यात सरकारी शिष्यवृत्तीसाठी अर्ज केला होता. मी त्याची स्थिती कशी तपासू शकतो?,90,240,144,0.625,1.6666666666666667
+P003,Government,Enquiry,Marathi,mT5 (SentencePiece),मी गेल्या महिन्यात सरकारी शिष्यवृत्तीसाठी अर्ज केला होता. मी त्याची स्थिती कशी तपासू शकतो?,90,240,33,2.727272727272727,7.2727272727272725
+P003,Government,Enquiry,Marathi,mBERT (WordPiece),मी गेल्या महिन्यात सरकारी शिष्यवृत्तीसाठी अर्ज केला होता. मी त्याची स्थिती कशी तपासू शकतो?,90,240,37,2.4324324324324325,6.486486486486487
+P004,Government,Complaint,English,GPT-2 (BPE),"My subsidy was approved, but the money has not been credited to my bank account.",80,80,17,4.705882352941177,4.705882352941177
+P004,Government,Complaint,English,mT5 (SentencePiece),"My subsidy was approved, but the money has not been credited to my bank account.",80,80,20,4.0,4.0
+P004,Government,Complaint,English,mBERT (WordPiece),"My subsidy was approved, but the money has not been credited to my bank account.",80,80,19,4.2105263157894735,4.2105263157894735
+P004,Government,Complaint,Hindi,GPT-2 (BPE),"मेरी सब्सिडी मंजूर हो गई है, लेकिन पैसे अभी तक मेरे बैंक खाते में जमा नहीं हुए हैं।",83,213,129,0.6434108527131783,1.6511627906976745
+P004,Government,Complaint,Hindi,mT5 (SentencePiece),"मेरी सब्सिडी मंजूर हो गई है, लेकिन पैसे अभी तक मेरे बैंक खाते में जमा नहीं हुए हैं।",83,213,35,2.3714285714285714,6.085714285714285
+P004,Government,Complaint,Hindi,mBERT (WordPiece),"मेरी सब्सिडी मंजूर हो गई है, लेकिन पैसे अभी तक मेरे बैंक खाते में जमा नहीं हुए हैं।",83,213,34,2.4411764705882355,6.264705882352941
+P004,Government,Complaint,Gujarati,GPT-2 (BPE),"મારી સબસિડી મંજૂર થઈ ગઈ છે, પરંતુ પૈસા હજી સુધી મારા બેંક ખાતામાં જમા થયા નથી.",78,200,200,0.39,1.0
+P004,Government,Complaint,Gujarati,mT5 (SentencePiece),"મારી સબસિડી મંજૂર થઈ ગઈ છે, પરંતુ પૈસા હજી સુધી મારા બેંક ખાતામાં જમા થયા નથી.",78,200,39,2.0,5.128205128205129
+P004,Government,Complaint,Gujarati,mBERT (WordPiece),"મારી સબસિડી મંજૂર થઈ ગઈ છે, પરંતુ પૈસા હજી સુધી મારા બેંક ખાતામાં જમા થયા નથી.",78,200,40,1.95,5.0
+P004,Government,Complaint,Marathi,GPT-2 (BPE),"माझे अनुदान मंजूर झाले आहे, पण पैसे अजून माझ्या बँक खात्यात जमा झालेले नाहीत.",77,201,116,0.6637931034482759,1.7327586206896552
+P004,Government,Complaint,Marathi,mT5 (SentencePiece),"माझे अनुदान मंजूर झाले आहे, पण पैसे अजून माझ्या बँक खात्यात जमा झालेले नाहीत.",77,201,33,2.3333333333333335,6.090909090909091
+P004,Government,Complaint,Marathi,mBERT (WordPiece),"माझे अनुदान मंजूर झाले आहे, पण पैसे अजून माझ्या बँक खात्यात जमा झालेले नाहीत.",77,201,37,2.081081081081081,5.4324324324324325
+P005,Government,Office lookup,English,GPT-2 (BPE),Which government office should I visit to apply for an old-age pension?,71,71,15,4.733333333333333,4.733333333333333
+P005,Government,Office lookup,English,mT5 (SentencePiece),Which government office should I visit to apply for an old-age pension?,71,71,17,4.176470588235294,4.176470588235294
+P005,Government,Office lookup,English,mBERT (WordPiece),Which government office should I visit to apply for an old-age pension?,71,71,17,4.176470588235294,4.176470588235294
+P005,Government,Office lookup,Hindi,GPT-2 (BPE),वृद्धावस्था पेंशन के लिए आवेदन करने हेतु मुझे किस सरकारी कार्यालय में जाना चाहिए?,81,215,127,0.6377952755905512,1.6929133858267718
+P005,Government,Office lookup,Hindi,mT5 (SentencePiece),वृद्धावस्था पेंशन के लिए आवेदन करने हेतु मुझे किस सरकारी कार्यालय में जाना चाहिए?,81,215,32,2.53125,6.71875
+P005,Government,Office lookup,Hindi,mBERT (WordPiece),वृद्धावस्था पेंशन के लिए आवेदन करने हेतु मुझे किस सरकारी कार्यालय में जाना चाहिए?,81,215,31,2.6129032258064515,6.935483870967742
+P005,Government,Office lookup,Gujarati,GPT-2 (BPE),વૃદ્ધાવસ્થા પેન્શન માટે અરજી કરવા મારે કઈ સરકારી કચેરીમાં જવું જોઈએ?,68,182,182,0.37362637362637363,1.0
+P005,Government,Office lookup,Gujarati,mT5 (SentencePiece),વૃદ્ધાવસ્થા પેન્શન માટે અરજી કરવા મારે કઈ સરકારી કચેરીમાં જવું જોઈએ?,68,182,30,2.2666666666666666,6.066666666666666
+P005,Government,Office lookup,Gujarati,mBERT (WordPiece),વૃદ્ધાવસ્થા પેન્શન માટે અરજી કરવા મારે કઈ સરકારી કચેરીમાં જવું જોઈએ?,68,182,38,1.7894736842105263,4.7894736842105265
+P005,Government,Office lookup,Marathi,GPT-2 (BPE),वृद्धापकाळ निवृत्तीवेतनासाठी अर्ज करण्यासाठी मी कोणत्या सरकारी कार्यालयात जावे?,79,219,129,0.6124031007751938,1.697674418604651
+P005,Government,Office lookup,Marathi,mT5 (SentencePiece),वृद्धापकाळ निवृत्तीवेतनासाठी अर्ज करण्यासाठी मी कोणत्या सरकारी कार्यालयात जावे?,79,219,26,3.0384615384615383,8.423076923076923
+P005,Government,Office lookup,Marathi,mBERT (WordPiece),वृद्धापकाळ निवृत्तीवेतनासाठी अर्ज करण्यासाठी मी कोणत्या सरकारी कार्यालयात जावे?,79,219,30,2.6333333333333333,7.3
+P006,Banking,Complaint,English,GPT-2 (BPE),"Money was deducted from my bank account, but the UPI transaction failed.",72,72,15,4.8,4.8
+P006,Banking,Complaint,English,mT5 (SentencePiece),"Money was deducted from my bank account, but the UPI transaction failed.",72,72,17,4.235294117647059,4.235294117647059
+P006,Banking,Complaint,English,mBERT (WordPiece),"Money was deducted from my bank account, but the UPI transaction failed.",72,72,17,4.235294117647059,4.235294117647059
+P006,Banking,Complaint,Hindi,GPT-2 (BPE),"मेरे बैंक खाते से पैसे कट गए, लेकिन यूपीआई लेनदेन विफल हो गया।",62,160,97,0.6391752577319587,1.6494845360824741
+P006,Banking,Complaint,Hindi,mT5 (SentencePiece),"मेरे बैंक खाते से पैसे कट गए, लेकिन यूपीआई लेनदेन विफल हो गया।",62,160,28,2.2142857142857144,5.714285714285714
+P006,Banking,Complaint,Hindi,mBERT (WordPiece),"मेरे बैंक खाते से पैसे कट गए, लेकिन यूपीआई लेनदेन विफल हो गया।",62,160,30,2.066666666666667,5.333333333333333
+P006,Banking,Complaint,Gujarati,GPT-2 (BPE),"મારા બેંક ખાતામાંથી પૈસા કપાઈ ગયા, પરંતુ યુપીઆઈ વ્યવહાર નિષ્ફળ ગયો.",67,177,177,0.3785310734463277,1.0
+P006,Banking,Complaint,Gujarati,mT5 (SentencePiece),"મારા બેંક ખાતામાંથી પૈસા કપાઈ ગયા, પરંતુ યુપીઆઈ વ્યવહાર નિષ્ફળ ગયો.",67,177,32,2.09375,5.53125
+P006,Banking,Complaint,Gujarati,mBERT (WordPiece),"મારા બેંક ખાતામાંથી પૈસા કપાઈ ગયા, પરંતુ યુપીઆઈ વ્યવહાર નિષ્ફળ ગયો.",67,177,41,1.6341463414634145,4.317073170731708
+P006,Banking,Complaint,Marathi,GPT-2 (BPE),"माझ्या बँक खात्यातून पैसे कापले गेले, पण यूपीआय व्यवहार अयशस्वी झाला.",69,183,108,0.6388888888888888,1.6944444444444444
+P006,Banking,Complaint,Marathi,mT5 (SentencePiece),"माझ्या बँक खात्यातून पैसे कापले गेले, पण यूपीआय व्यवहार अयशस्वी झाला.",69,183,30,2.3,6.1
+P006,Banking,Complaint,Marathi,mBERT (WordPiece),"माझ्या बँक खात्यातून पैसे कापले गेले, पण यूपीआय व्यवहार अयशस्वी झाला.",69,183,35,1.9714285714285715,5.228571428571429
+P007,Banking,Enquiry,English,GPT-2 (BPE),I have not received my refund for a failed online payment. When will I get it?,78,78,18,4.333333333333333,4.333333333333333
+P007,Banking,Enquiry,English,mT5 (SentencePiece),I have not received my refund for a failed online payment. When will I get it?,78,78,22,3.5454545454545454,3.5454545454545454
+P007,Banking,Enquiry,English,mBERT (WordPiece),I have not received my refund for a failed online payment. When will I get it?,78,78,19,4.105263157894737,4.105263157894737
+P007,Banking,Enquiry,Hindi,GPT-2 (BPE),मुझे असफल ऑनलाइन भुगतान का रिफंड नहीं मिला है। मुझे यह कब मिलेगा?,65,169,100,0.65,1.69
+P007,Banking,Enquiry,Hindi,mT5 (SentencePiece),मुझे असफल ऑनलाइन भुगतान का रिफंड नहीं मिला है। मुझे यह कब मिलेगा?,65,169,30,2.1666666666666665,5.633333333333334
+P007,Banking,Enquiry,Hindi,mBERT (WordPiece),मुझे असफल ऑनलाइन भुगतान का रिफंड नहीं मिला है। मुझे यह कब मिलेगा?,65,169,37,1.7567567567567568,4.5675675675675675
+P007,Banking,Enquiry,Gujarati,GPT-2 (BPE),નિષ્ફળ થયેલી ઑનલાઇન ચુકવણીનું રિફંડ મને મળ્યું નથી. તે મને ક્યારે મળશે?,71,187,187,0.37967914438502676,1.0
+P007,Banking,Enquiry,Gujarati,mT5 (SentencePiece),નિષ્ફળ થયેલી ઑનલાઇન ચુકવણીનું રિફંડ મને મળ્યું નથી. તે મને ક્યારે મળશે?,71,187,37,1.9189189189189189,5.054054054054054
+P007,Banking,Enquiry,Gujarati,mBERT (WordPiece),નિષ્ફળ થયેલી ઑનલાઇન ચુકવણીનું રિફંડ મને મળ્યું નથી. તે મને ક્યારે મળશે?,71,187,40,1.775,4.675
+P007,Banking,Enquiry,Marathi,GPT-2 (BPE),अयशस्वी ऑनलाइन पेमेंटचा परतावा मला मिळालेला नाही. तो मला कधी मिळेल?,67,177,103,0.6504854368932039,1.7184466019417475
+P007,Banking,Enquiry,Marathi,mT5 (SentencePiece),अयशस्वी ऑनलाइन पेमेंटचा परतावा मला मिळालेला नाही. तो मला कधी मिळेल?,67,177,28,2.392857142857143,6.321428571428571
+P007,Banking,Enquiry,Marathi,mBERT (WordPiece),अयशस्वी ऑनलाइन पेमेंटचा परतावा मला मिळालेला नाही. तो मला कधी मिळेल?,67,177,35,1.9142857142857144,5.057142857142857
+P008,Banking,Enquiry,English,GPT-2 (BPE),How can I update my mobile number linked to my bank account?,60,60,13,4.615384615384615,4.615384615384615
+P008,Banking,Enquiry,English,mT5 (SentencePiece),How can I update my mobile number linked to my bank account?,60,60,14,4.285714285714286,4.285714285714286
+P008,Banking,Enquiry,English,mBERT (WordPiece),How can I update my mobile number linked to my bank account?,60,60,13,4.615384615384615,4.615384615384615
+P008,Banking,Enquiry,Hindi,GPT-2 (BPE),मैं अपने बैंक खाते से जुड़ा मोबाइल नंबर कैसे अपडेट कर सकता हूँ?,63,163,97,0.6494845360824743,1.6804123711340206
+P008,Banking,Enquiry,Hindi,mT5 (SentencePiece),मैं अपने बैंक खाते से जुड़ा मोबाइल नंबर कैसे अपडेट कर सकता हूँ?,63,163,28,2.25,5.821428571428571
+P008,Banking,Enquiry,Hindi,mBERT (WordPiece),मैं अपने बैंक खाते से जुड़ा मोबाइल नंबर कैसे अपडेट कर सकता हूँ?,63,163,30,2.1,5.433333333333334
+P008,Banking,Enquiry,Gujarati,GPT-2 (BPE),મારા બેંક ખાતા સાથે જોડાયેલો મોબાઇલ નંબર હું કેવી રીતે અપડેટ કરી શકું?,70,184,184,0.3804347826086957,1.0
+P008,Banking,Enquiry,Gujarati,mT5 (SentencePiece),મારા બેંક ખાતા સાથે જોડાયેલો મોબાઇલ નંબર હું કેવી રીતે અપડેટ કરી શકું?,70,184,33,2.121212121212121,5.575757575757576
+P008,Banking,Enquiry,Gujarati,mBERT (WordPiece),મારા બેંક ખાતા સાથે જોડાયેલો મોબાઇલ નંબર હું કેવી રીતે અપડેટ કરી શકું?,70,184,39,1.794871794871795,4.717948717948718
+P008,Banking,Enquiry,Marathi,GPT-2 (BPE),माझ्या बँक खात्याशी जोडलेला मोबाईल क्रमांक मी कसा अपडेट करू शकतो?,65,173,101,0.6435643564356436,1.7128712871287128
+P008,Banking,Enquiry,Marathi,mT5 (SentencePiece),माझ्या बँक खात्याशी जोडलेला मोबाईल क्रमांक मी कसा अपडेट करू शकतो?,65,173,28,2.3214285714285716,6.178571428571429
+P008,Banking,Enquiry,Marathi,mBERT (WordPiece),माझ्या बँक खात्याशी जोडलेला मोबाईल क्रमांक मी कसा अपडेट करू शकतो?,65,173,34,1.911764705882353,5.088235294117647
+P009,Banking,Complaint,English,GPT-2 (BPE),There is a transaction in my bank statement that I do not recognise.,68,68,14,4.857142857142857,4.857142857142857
+P009,Banking,Complaint,English,mT5 (SentencePiece),There is a transaction in my bank statement that I do not recognise.,68,68,16,4.25,4.25
+P009,Banking,Complaint,English,mBERT (WordPiece),There is a transaction in my bank statement that I do not recognise.,68,68,17,4.0,4.0
+P009,Banking,Complaint,Hindi,GPT-2 (BPE),मेरे बैंक स्टेटमेंट में एक ऐसा लेनदेन दिख रहा है जिसे मैं पहचानता नहीं हूँ।,75,197,118,0.635593220338983,1.6694915254237288
+P009,Banking,Complaint,Hindi,mT5 (SentencePiece),मेरे बैंक स्टेटमेंट में एक ऐसा लेनदेन दिख रहा है जिसे मैं पहचानता नहीं हूँ।,75,197,30,2.5,6.566666666666666
+P009,Banking,Complaint,Hindi,mBERT (WordPiece),मेरे बैंक स्टेटमेंट में एक ऐसा लेनदेन दिख रहा है जिसे मैं पहचानता नहीं हूँ।,75,197,34,2.2058823529411766,5.794117647058823
+P009,Banking,Complaint,Gujarati,GPT-2 (BPE),મારા બેંક સ્ટેટમેન્ટમાં એક એવો વ્યવહાર દેખાય છે જેને હું ઓળખતો નથી.,67,177,177,0.3785310734463277,1.0
+P009,Banking,Complaint,Gujarati,mT5 (SentencePiece),મારા બેંક સ્ટેટમેન્ટમાં એક એવો વ્યવહાર દેખાય છે જેને હું ઓળખતો નથી.,67,177,29,2.310344827586207,6.103448275862069
+P009,Banking,Complaint,Gujarati,mBERT (WordPiece),મારા બેંક સ્ટેટમેન્ટમાં એક એવો વ્યવહાર દેખાય છે જેને હું ઓળખતો નથી.,67,177,37,1.8108108108108107,4.783783783783784
+P009,Banking,Complaint,Marathi,GPT-2 (BPE),माझ्या बँक स्टेटमेंटमध्ये एक असा व्यवहार दिसत आहे जो माझ्या ओळखीचा नाही.,72,192,113,0.6371681415929203,1.6991150442477876
+P009,Banking,Complaint,Marathi,mT5 (SentencePiece),माझ्या बँक स्टेटमेंटमध्ये एक असा व्यवहार दिसत आहे जो माझ्या ओळखीचा नाही.,72,192,27,2.6666666666666665,7.111111111111111
+P009,Banking,Complaint,Marathi,mBERT (WordPiece),माझ्या बँक स्टेटमेंटमध्ये एक असा व्यवहार दिसत आहे जो माझ्या ओळखीचा नाही.,72,192,32,2.25,6.0
+P010,Banking,Office lookup,English,GPT-2 (BPE),Where can I find the nearest branch of my bank?,47,47,11,4.2727272727272725,4.2727272727272725
+P010,Banking,Office lookup,English,mT5 (SentencePiece),Where can I find the nearest branch of my bank?,47,47,13,3.6153846153846154,3.6153846153846154
+P010,Banking,Office lookup,English,mBERT (WordPiece),Where can I find the nearest branch of my bank?,47,47,11,4.2727272727272725,4.2727272727272725
+P010,Banking,Office lookup,Hindi,GPT-2 (BPE),मुझे अपने बैंक की सबसे नज़दीकी शाखा कहाँ मिलेगी?,48,126,76,0.631578947368421,1.6578947368421053
+P010,Banking,Office lookup,Hindi,mT5 (SentencePiece),मुझे अपने बैंक की सबसे नज़दीकी शाखा कहाँ मिलेगी?,48,126,22,2.1818181818181817,5.7272727272727275
+P010,Banking,Office lookup,Hindi,mBERT (WordPiece),मुझे अपने बैंक की सबसे नज़दीकी शाखा कहाँ मिलेगी?,48,126,22,2.1818181818181817,5.7272727272727275
+P010,Banking,Office lookup,Gujarati,GPT-2 (BPE),મને મારી બેંકની સૌથી નજીકની શાખા ક્યાં મળશે?,44,116,116,0.3793103448275862,1.0
+P010,Banking,Office lookup,Gujarati,mT5 (SentencePiece),મને મારી બેંકની સૌથી નજીકની શાખા ક્યાં મળશે?,44,116,22,2.0,5.2727272727272725
+P010,Banking,Office lookup,Gujarati,mBERT (WordPiece),મને મારી બેંકની સૌથી નજીકની શાખા ક્યાં મળશે?,44,116,23,1.9130434782608696,5.043478260869565
+P010,Banking,Office lookup,Marathi,GPT-2 (BPE),मला माझ्या बँकेची सर्वात जवळची शाखा कुठे मिळेल?,47,125,73,0.6438356164383562,1.7123287671232876
+P010,Banking,Office lookup,Marathi,mT5 (SentencePiece),मला माझ्या बँकेची सर्वात जवळची शाखा कुठे मिळेल?,47,125,21,2.238095238095238,5.9523809523809526
+P010,Banking,Office lookup,Marathi,mBERT (WordPiece),मला माझ्या बँकेची सर्वात जवळची शाखा कुठे मिळेल?,47,125,24,1.9583333333333333,5.208333333333333
+P011,Healthcare,Enquiry,English,GPT-2 (BPE),How can I book an appointment with a doctor at a government hospital?,69,69,14,4.928571428571429,4.928571428571429
+P011,Healthcare,Enquiry,English,mT5 (SentencePiece),How can I book an appointment with a doctor at a government hospital?,69,69,17,4.0588235294117645,4.0588235294117645
+P011,Healthcare,Enquiry,English,mBERT (WordPiece),How can I book an appointment with a doctor at a government hospital?,69,69,14,4.928571428571429,4.928571428571429
+P011,Healthcare,Enquiry,Hindi,GPT-2 (BPE),सरकारी अस्पताल में डॉक्टर से मिलने के लिए मैं अपॉइंटमेंट कैसे बुक कर सकता हूँ?,78,204,124,0.6290322580645161,1.6451612903225807
+P011,Healthcare,Enquiry,Hindi,mT5 (SentencePiece),सरकारी अस्पताल में डॉक्टर से मिलने के लिए मैं अपॉइंटमेंट कैसे बुक कर सकता हूँ?,78,204,31,2.5161290322580645,6.580645161290323
+P011,Healthcare,Enquiry,Hindi,mBERT (WordPiece),सरकारी अस्पताल में डॉक्टर से मिलने के लिए मैं अपॉइंटमेंट कैसे बुक कर सकता हूँ?,78,204,36,2.1666666666666665,5.666666666666667
+P011,Healthcare,Enquiry,Gujarati,GPT-2 (BPE),સરકારી હોસ્પિટલમાં ડૉક્ટરને મળવા માટે હું એપોઇન્ટમેન્ટ કેવી રીતે બુક કરી શકું?,78,210,210,0.37142857142857144,1.0
+P011,Healthcare,Enquiry,Gujarati,mT5 (SentencePiece),સરકારી હોસ્પિટલમાં ડૉક્ટરને મળવા માટે હું એપોઇન્ટમેન્ટ કેવી રીતે બુક કરી શકું?,78,210,34,2.2941176470588234,6.176470588235294
+P011,Healthcare,Enquiry,Gujarati,mBERT (WordPiece),સરકારી હોસ્પિટલમાં ડૉક્ટરને મળવા માટે હું એપોઇન્ટમેન્ટ કેવી રીતે બુક કરી શકું?,78,210,44,1.7727272727272727,4.7727272727272725
+P011,Healthcare,Enquiry,Marathi,GPT-2 (BPE),सरकारी रुग्णालयात डॉक्टरांची भेट घेण्यासाठी मी अपॉइंटमेंट कशी बुक करू शकतो?,75,203,123,0.6097560975609756,1.6504065040650406
+P011,Healthcare,Enquiry,Marathi,mT5 (SentencePiece),सरकारी रुग्णालयात डॉक्टरांची भेट घेण्यासाठी मी अपॉइंटमेंट कशी बुक करू शकतो?,75,203,28,2.6785714285714284,7.25
+P011,Healthcare,Enquiry,Marathi,mBERT (WordPiece),सरकारी रुग्णालयात डॉक्टरांची भेट घेण्यासाठी मी अपॉइंटमेंट कशी बुक करू शकतो?,75,203,34,2.2058823529411766,5.970588235294118
+P012,Healthcare,Complaint,English,GPT-2 (BPE),My health insurance claim has been pending for more than two weeks.,67,67,13,5.153846153846154,5.153846153846154
+P012,Healthcare,Complaint,English,mT5 (SentencePiece),My health insurance claim has been pending for more than two weeks.,67,67,16,4.1875,4.1875
+P012,Healthcare,Complaint,English,mBERT (WordPiece),My health insurance claim has been pending for more than two weeks.,67,67,14,4.785714285714286,4.785714285714286
+P012,Healthcare,Complaint,Hindi,GPT-2 (BPE),मेरा स्वास्थ्य बीमा क्लेम दो सप्ताह से अधिक समय से लंबित है।,60,158,94,0.6382978723404256,1.6808510638297873
+P012,Healthcare,Complaint,Hindi,mT5 (SentencePiece),मेरा स्वास्थ्य बीमा क्लेम दो सप्ताह से अधिक समय से लंबित है।,60,158,23,2.608695652173913,6.869565217391305
+P012,Healthcare,Complaint,Hindi,mBERT (WordPiece),मेरा स्वास्थ्य बीमा क्लेम दो सप्ताह से अधिक समय से लंबित है।,60,158,26,2.3076923076923075,6.076923076923077
+P012,Healthcare,Complaint,Gujarati,GPT-2 (BPE),મારો હેલ્થ ઇન્શ્યોરન્સ ક્લેમ બે અઠવાડિયાથી વધુ સમયથી પેન્ડિંગ છે.,65,175,175,0.37142857142857144,1.0
+P012,Healthcare,Complaint,Gujarati,mT5 (SentencePiece),મારો હેલ્થ ઇન્શ્યોરન્સ ક્લેમ બે અઠવાડિયાથી વધુ સમયથી પેન્ડિંગ છે.,65,175,28,2.3214285714285716,6.25
+P012,Healthcare,Complaint,Gujarati,mBERT (WordPiece),મારો હેલ્થ ઇન્શ્યોરન્સ ક્લેમ બે અઠવાડિયાથી વધુ સમયથી પેન્ડિંગ છે.,65,175,38,1.7105263157894737,4.605263157894737
+P012,Healthcare,Complaint,Marathi,GPT-2 (BPE),माझा आरोग्य विम्याचा दावा दोन आठवड्यांपेक्षा जास्त काळ प्रलंबित आहे.,68,184,107,0.6355140186915887,1.719626168224299
+P012,Healthcare,Complaint,Marathi,mT5 (SentencePiece),माझा आरोग्य विम्याचा दावा दोन आठवड्यांपेक्षा जास्त काळ प्रलंबित आहे.,68,184,27,2.5185185185185186,6.814814814814815
+P012,Healthcare,Complaint,Marathi,mBERT (WordPiece),माझा आरोग्य विम्याचा दावा दोन आठवड्यांपेक्षा जास्त काळ प्रलंबित आहे.,68,184,33,2.0606060606060606,5.575757575757576
+P013,Healthcare,Enquiry,English,GPT-2 (BPE),Is this medicine available at the nearest government pharmacy?,62,62,10,6.2,6.2
+P013,Healthcare,Enquiry,English,mT5 (SentencePiece),Is this medicine available at the nearest government pharmacy?,62,62,12,5.166666666666667,5.166666666666667
+P013,Healthcare,Enquiry,English,mBERT (WordPiece),Is this medicine available at the nearest government pharmacy?,62,62,12,5.166666666666667,5.166666666666667
+P013,Healthcare,Enquiry,Hindi,GPT-2 (BPE),क्या यह दवा नज़दीकी सरकारी दवा की दुकान पर उपलब्ध है?,53,137,80,0.6625,1.7125
+P013,Healthcare,Enquiry,Hindi,mT5 (SentencePiece),क्या यह दवा नज़दीकी सरकारी दवा की दुकान पर उपलब्ध है?,53,137,23,2.3043478260869565,5.956521739130435
+P013,Healthcare,Enquiry,Hindi,mBERT (WordPiece),क्या यह दवा नज़दीकी सरकारी दवा की दुकान पर उपलब्ध है?,53,137,20,2.65,6.85
+P013,Healthcare,Enquiry,Gujarati,GPT-2 (BPE),શું આ દવા નજીકની સરકારી દવાની દુકાનમાં ઉપલબ્ધ છે?,49,129,129,0.3798449612403101,1.0
+P013,Healthcare,Enquiry,Gujarati,mT5 (SentencePiece),શું આ દવા નજીકની સરકારી દવાની દુકાનમાં ઉપલબ્ધ છે?,49,129,22,2.227272727272727,5.863636363636363
+P013,Healthcare,Enquiry,Gujarati,mBERT (WordPiece),શું આ દવા નજીકની સરકારી દવાની દુકાનમાં ઉપલબ્ધ છે?,49,129,28,1.75,4.607142857142857
+P013,Healthcare,Enquiry,Marathi,GPT-2 (BPE),हे औषध जवळच्या सरकारी औषधालयात उपलब्ध आहे का?,45,119,70,0.6428571428571429,1.7
+P013,Healthcare,Enquiry,Marathi,mT5 (SentencePiece),हे औषध जवळच्या सरकारी औषधालयात उपलब्ध आहे का?,45,119,20,2.25,5.95
+P013,Healthcare,Enquiry,Marathi,mBERT (WordPiece),हे औषध जवळच्या सरकारी औषधालयात उपलब्ध आहे का?,45,119,17,2.6470588235294117,7.0
+P014,Healthcare,Complaint,English,GPT-2 (BPE),My medical test report is not available on the hospital website.,64,64,12,5.333333333333333,5.333333333333333
+P014,Healthcare,Complaint,English,mT5 (SentencePiece),My medical test report is not available on the hospital website.,64,64,12,5.333333333333333,5.333333333333333
+P014,Healthcare,Complaint,English,mBERT (WordPiece),My medical test report is not available on the hospital website.,64,64,12,5.333333333333333,5.333333333333333
+P014,Healthcare,Complaint,Hindi,GPT-2 (BPE),मेरी मेडिकल जांच की रिपोर्ट अस्पताल की वेबसाइट पर उपलब्ध नहीं है।,65,173,105,0.6190476190476191,1.6476190476190475
+P014,Healthcare,Complaint,Hindi,mT5 (SentencePiece),मेरी मेडिकल जांच की रिपोर्ट अस्पताल की वेबसाइट पर उपलब्ध नहीं है।,65,173,24,2.7083333333333335,7.208333333333333
+P014,Healthcare,Complaint,Hindi,mBERT (WordPiece),मेरी मेडिकल जांच की रिपोर्ट अस्पताल की वेबसाइट पर उपलब्ध नहीं है।,65,173,26,2.5,6.653846153846154
+P014,Healthcare,Complaint,Gujarati,GPT-2 (BPE),મારો મેડિકલ ટેસ્ટ રિપોર્ટ હોસ્પિટલની વેબસાઇટ પર ઉપલબ્ધ નથી.,59,159,159,0.3710691823899371,1.0
+P014,Healthcare,Complaint,Gujarati,mT5 (SentencePiece),મારો મેડિકલ ટેસ્ટ રિપોર્ટ હોસ્પિટલની વેબસાઇટ પર ઉપલબ્ધ નથી.,59,159,27,2.185185185185185,5.888888888888889
+P014,Healthcare,Complaint,Gujarati,mBERT (WordPiece),મારો મેડિકલ ટેસ્ટ રિપોર્ટ હોસ્પિટલની વેબસાઇટ પર ઉપલબ્ધ નથી.,59,159,41,1.4390243902439024,3.8780487804878048
+P014,Healthcare,Complaint,Marathi,GPT-2 (BPE),माझा वैद्यकीय तपासणीचा अहवाल रुग्णालयाच्या वेबसाइटवर उपलब्ध नाही.,65,179,105,0.6190476190476191,1.7047619047619047
+P014,Healthcare,Complaint,Marathi,mT5 (SentencePiece),माझा वैद्यकीय तपासणीचा अहवाल रुग्णालयाच्या वेबसाइटवर उपलब्ध नाही.,65,179,26,2.5,6.884615384615385
+P014,Healthcare,Complaint,Marathi,mBERT (WordPiece),माझा वैद्यकीय तपासणीचा अहवाल रुग्णालयाच्या वेबसाइटवर उपलब्ध नाही.,65,179,27,2.4074074074074074,6.62962962962963
+P015,Healthcare,Office lookup,English,GPT-2 (BPE),Where is the health insurance help desk in this hospital?,57,57,11,5.181818181818182,5.181818181818182
+P015,Healthcare,Office lookup,English,mT5 (SentencePiece),Where is the health insurance help desk in this hospital?,57,57,12,4.75,4.75
+P015,Healthcare,Office lookup,English,mBERT (WordPiece),Where is the health insurance help desk in this hospital?,57,57,12,4.75,4.75
+P015,Healthcare,Office lookup,Hindi,GPT-2 (BPE),इस अस्पताल में स्वास्थ्य बीमा सहायता केंद्र कहाँ है?,52,138,81,0.6419753086419753,1.7037037037037037
+P015,Healthcare,Office lookup,Hindi,mT5 (SentencePiece),इस अस्पताल में स्वास्थ्य बीमा सहायता केंद्र कहाँ है?,52,138,18,2.888888888888889,7.666666666666667
+P015,Healthcare,Office lookup,Hindi,mBERT (WordPiece),इस अस्पताल में स्वास्थ्य बीमा सहायता केंद्र कहाँ है?,52,138,20,2.6,6.9
+P015,Healthcare,Office lookup,Gujarati,GPT-2 (BPE),આ હોસ્પિટલમાં હેલ્થ ઇન્શ્યોરન્સ સહાય કેન્દ્ર ક્યાં છે?,54,146,146,0.3698630136986301,1.0
+P015,Healthcare,Office lookup,Gujarati,mT5 (SentencePiece),આ હોસ્પિટલમાં હેલ્થ ઇન્શ્યોરન્સ સહાય કેન્દ્ર ક્યાં છે?,54,146,21,2.5714285714285716,6.9523809523809526
+P015,Healthcare,Office lookup,Gujarati,mBERT (WordPiece),આ હોસ્પિટલમાં હેલ્થ ઇન્શ્યોરન્સ સહાય કેન્દ્ર ક્યાં છે?,54,146,34,1.588235294117647,4.294117647058823
+P015,Healthcare,Office lookup,Marathi,GPT-2 (BPE),या रुग्णालयात आरोग्य विमा मदत केंद्र कुठे आहे?,46,122,73,0.6301369863013698,1.6712328767123288
+P015,Healthcare,Office lookup,Marathi,mT5 (SentencePiece),या रुग्णालयात आरोग्य विमा मदत केंद्र कुठे आहे?,46,122,19,2.4210526315789473,6.421052631578948
+P015,Healthcare,Office lookup,Marathi,mBERT (WordPiece),या रुग्णालयात आरोग्य विमा मदत केंद्र कुठे आहे?,46,122,20,2.3,6.1
+P016,Education,Enquiry,English,GPT-2 (BPE),When will the university admission applications open for the next academic year?,80,80,13,6.153846153846154,6.153846153846154
+P016,Education,Enquiry,English,mT5 (SentencePiece),When will the university admission applications open for the next academic year?,80,80,16,5.0,5.0
+P016,Education,Enquiry,English,mBERT (WordPiece),When will the university admission applications open for the next academic year?,80,80,13,6.153846153846154,6.153846153846154
+P016,Education,Enquiry,Hindi,GPT-2 (BPE),अगले शैक्षणिक वर्ष के लिए विश्वविद्यालय में प्रवेश के आवेदन कब शुरू होंगे?,74,196,122,0.6065573770491803,1.6065573770491803
+P016,Education,Enquiry,Hindi,mT5 (SentencePiece),अगले शैक्षणिक वर्ष के लिए विश्वविद्यालय में प्रवेश के आवेदन कब शुरू होंगे?,74,196,26,2.8461538461538463,7.538461538461538
+P016,Education,Enquiry,Hindi,mBERT (WordPiece),अगले शैक्षणिक वर्ष के लिए विश्वविद्यालय में प्रवेश के आवेदन कब शुरू होंगे?,74,196,24,3.0833333333333335,8.166666666666666
+P016,Education,Enquiry,Gujarati,GPT-2 (BPE),આગામી શૈક્ષણિક વર્ષ માટે યુનિવર્સિટીમાં પ્રવેશની અરજીઓ ક્યારે શરૂ થશે?,70,190,190,0.3684210526315789,1.0
+P016,Education,Enquiry,Gujarati,mT5 (SentencePiece),આગામી શૈક્ષણિક વર્ષ માટે યુનિવર્સિટીમાં પ્રવેશની અરજીઓ ક્યારે શરૂ થશે?,70,190,32,2.1875,5.9375
+P016,Education,Enquiry,Gujarati,mBERT (WordPiece),આગામી શૈક્ષણિક વર્ષ માટે યુનિવર્સિટીમાં પ્રવેશની અરજીઓ ક્યારે શરૂ થશે?,70,190,39,1.794871794871795,4.871794871794871
+P016,Education,Enquiry,Marathi,GPT-2 (BPE),पुढील शैक्षणिक वर्षासाठी विद्यापीठाच्या प्रवेश अर्जांची प्रक्रिया कधी सुरू होईल?,80,220,134,0.5970149253731343,1.6417910447761195
+P016,Education,Enquiry,Marathi,mT5 (SentencePiece),पुढील शैक्षणिक वर्षासाठी विद्यापीठाच्या प्रवेश अर्जांची प्रक्रिया कधी सुरू होईल?,80,220,28,2.857142857142857,7.857142857142857
+P016,Education,Enquiry,Marathi,mBERT (WordPiece),पुढील शैक्षणिक वर्षासाठी विद्यापीठाच्या प्रवेश अर्जांची प्रक्रिया कधी सुरू होईल?,80,220,28,2.857142857142857,7.857142857142857
+P017,Education,Complaint,English,GPT-2 (BPE),My examination result is showing as withheld. Whom should I contact?,68,68,14,4.857142857142857,4.857142857142857
+P017,Education,Complaint,English,mT5 (SentencePiece),My examination result is showing as withheld. Whom should I contact?,68,68,17,4.0,4.0
+P017,Education,Complaint,English,mBERT (WordPiece),My examination result is showing as withheld. Whom should I contact?,68,68,15,4.533333333333333,4.533333333333333
+P017,Education,Complaint,Hindi,GPT-2 (BPE),मेरा परीक्षा परिणाम रोका हुआ दिख रहा है। मुझे किससे संपर्क करना चाहिए?,70,184,108,0.6481481481481481,1.7037037037037037
+P017,Education,Complaint,Hindi,mT5 (SentencePiece),मेरा परीक्षा परिणाम रोका हुआ दिख रहा है। मुझे किससे संपर्क करना चाहिए?,70,184,31,2.2580645161290325,5.935483870967742
+P017,Education,Complaint,Hindi,mBERT (WordPiece),मेरा परीक्षा परिणाम रोका हुआ दिख रहा है। मुझे किससे संपर्क करना चाहिए?,70,184,29,2.413793103448276,6.344827586206897
+P017,Education,Complaint,Gujarati,GPT-2 (BPE),મારું પરીક્ષાનું પરિણામ અટકાવેલું બતાવે છે. મારે કોનો સંપર્ક કરવો જોઈએ?,71,189,189,0.37566137566137564,1.0
+P017,Education,Complaint,Gujarati,mT5 (SentencePiece),મારું પરીક્ષાનું પરિણામ અટકાવેલું બતાવે છે. મારે કોનો સંપર્ક કરવો જોઈએ?,71,189,31,2.2903225806451615,6.096774193548387
+P017,Education,Complaint,Gujarati,mBERT (WordPiece),મારું પરીક્ષાનું પરિણામ અટકાવેલું બતાવે છે. મારે કોનો સંપર્ક કરવો જોઈએ?,71,189,42,1.6904761904761905,4.5
+P017,Education,Complaint,Marathi,GPT-2 (BPE),माझा परीक्षेचा निकाल रोखून धरल्याचे दिसत आहे. मी कोणाशी संपर्क साधावा?,70,186,109,0.6422018348623854,1.7064220183486238
+P017,Education,Complaint,Marathi,mT5 (SentencePiece),माझा परीक्षेचा निकाल रोखून धरल्याचे दिसत आहे. मी कोणाशी संपर्क साधावा?,70,186,27,2.5925925925925926,6.888888888888889
+P017,Education,Complaint,Marathi,mBERT (WordPiece),माझा परीक्षेचा निकाल रोखून धरल्याचे दिसत आहे. मी कोणाशी संपर्क साधावा?,70,186,34,2.0588235294117645,5.470588235294118
+P018,Education,Complaint,English,GPT-2 (BPE),"My scholarship application was rejected, but I have not been told the reason.",77,77,15,5.133333333333334,5.133333333333334
+P018,Education,Complaint,English,mT5 (SentencePiece),"My scholarship application was rejected, but I have not been told the reason.",77,77,19,4.052631578947368,4.052631578947368
+P018,Education,Complaint,English,mBERT (WordPiece),"My scholarship application was rejected, but I have not been told the reason.",77,77,15,5.133333333333334,5.133333333333334
+P018,Education,Complaint,Hindi,GPT-2 (BPE),"मेरा छात्रवृत्ति आवेदन अस्वीकार कर दिया गया है, लेकिन मुझे कारण नहीं बताया गया।",79,209,122,0.6475409836065574,1.7131147540983607
+P018,Education,Complaint,Hindi,mT5 (SentencePiece),"मेरा छात्रवृत्ति आवेदन अस्वीकार कर दिया गया है, लेकिन मुझे कारण नहीं बताया गया।",79,209,32,2.46875,6.53125
+P018,Education,Complaint,Hindi,mBERT (WordPiece),"मेरा छात्रवृत्ति आवेदन अस्वीकार कर दिया गया है, लेकिन मुझे कारण नहीं बताया गया।",79,209,31,2.5483870967741935,6.741935483870968
+P018,Education,Complaint,Gujarati,GPT-2 (BPE),"મારી શિષ્યવૃત્તિની અરજી નકારી કાઢવામાં આવી છે, પરંતુ મને તેનું કારણ જણાવવામાં આવ્યું નથી.",89,237,237,0.3755274261603376,1.0
+P018,Education,Complaint,Gujarati,mT5 (SentencePiece),"મારી શિષ્યવૃત્તિની અરજી નકારી કાઢવામાં આવી છે, પરંતુ મને તેનું કારણ જણાવવામાં આવ્યું નથી.",89,237,38,2.3421052631578947,6.2368421052631575
+P018,Education,Complaint,Gujarati,mBERT (WordPiece),"મારી શિષ્યવૃત્તિની અરજી નકારી કાઢવામાં આવી છે, પરંતુ મને તેનું કારણ જણાવવામાં આવ્યું નથી.",89,237,38,2.3421052631578947,6.2368421052631575
+P018,Education,Complaint,Marathi,GPT-2 (BPE),"माझा शिष्यवृत्तीचा अर्ज नाकारण्यात आला आहे, पण मला त्याचे कारण सांगण्यात आलेले नाही.",84,224,129,0.6511627906976745,1.7364341085271318
+P018,Education,Complaint,Marathi,mT5 (SentencePiece),"माझा शिष्यवृत्तीचा अर्ज नाकारण्यात आला आहे, पण मला त्याचे कारण सांगण्यात आलेले नाही.",84,224,30,2.8,7.466666666666667
+P018,Education,Complaint,Marathi,mBERT (WordPiece),"माझा शिष्यवृत्तीचा अर्ज नाकारण्यात आला आहे, पण मला त्याचे कारण सांगण्यात आलेले नाही.",84,224,34,2.4705882352941178,6.588235294117647
+P019,Education,Enquiry,English,GPT-2 (BPE),How do I register on the government employment portal?,54,54,10,5.4,5.4
+P019,Education,Enquiry,English,mT5 (SentencePiece),How do I register on the government employment portal?,54,54,11,4.909090909090909,4.909090909090909
+P019,Education,Enquiry,English,mBERT (WordPiece),How do I register on the government employment portal?,54,54,10,5.4,5.4
+P019,Education,Enquiry,Hindi,GPT-2 (BPE),मैं सरकारी रोजगार पोर्टल पर पंजीकरण कैसे करूँ?,46,122,75,0.6133333333333333,1.6266666666666667
+P019,Education,Enquiry,Hindi,mT5 (SentencePiece),मैं सरकारी रोजगार पोर्टल पर पंजीकरण कैसे करूँ?,46,122,19,2.4210526315789473,6.421052631578948
+P019,Education,Enquiry,Hindi,mBERT (WordPiece),मैं सरकारी रोजगार पोर्टल पर पंजीकरण कैसे करूँ?,46,122,22,2.090909090909091,5.545454545454546
+P019,Education,Enquiry,Gujarati,GPT-2 (BPE),હું સરકારી રોજગાર પોર્ટલ પર નોંધણી કેવી રીતે કરું?,50,132,132,0.3787878787878788,1.0
+P019,Education,Enquiry,Gujarati,mT5 (SentencePiece),હું સરકારી રોજગાર પોર્ટલ પર નોંધણી કેવી રીતે કરું?,50,132,22,2.272727272727273,6.0
+P019,Education,Enquiry,Gujarati,mBERT (WordPiece),હું સરકારી રોજગાર પોર્ટલ પર નોંધણી કેવી રીતે કરું?,50,132,27,1.8518518518518519,4.888888888888889
+P019,Education,Enquiry,Marathi,GPT-2 (BPE),मी सरकारी रोजगार पोर्टलवर नोंदणी कशी करू?,41,109,67,0.6119402985074627,1.626865671641791
+P019,Education,Enquiry,Marathi,mT5 (SentencePiece),मी सरकारी रोजगार पोर्टलवर नोंदणी कशी करू?,41,109,19,2.1578947368421053,5.7368421052631575
+P019,Education,Enquiry,Marathi,mBERT (WordPiece),मी सरकारी रोजगार पोर्टलवर नोंदणी कशी करू?,41,109,19,2.1578947368421053,5.7368421052631575
+P020,Education,Office lookup,English,GPT-2 (BPE),Which university department handles student migration certificates?,67,67,8,8.375,8.375
+P020,Education,Office lookup,English,mT5 (SentencePiece),Which university department handles student migration certificates?,67,67,12,5.583333333333333,5.583333333333333
+P020,Education,Office lookup,English,mBERT (WordPiece),Which university department handles student migration certificates?,67,67,12,5.583333333333333,5.583333333333333
+P020,Education,Office lookup,Hindi,GPT-2 (BPE),छात्रों के माइग्रेशन प्रमाणपत्र का काम विश्वविद्यालय का कौन सा विभाग संभालता है?,80,214,124,0.6451612903225806,1.7258064516129032
+P020,Education,Office lookup,Hindi,mT5 (SentencePiece),छात्रों के माइग्रेशन प्रमाणपत्र का काम विश्वविद्यालय का कौन सा विभाग संभालता है?,80,214,27,2.962962962962963,7.925925925925926
+P020,Education,Office lookup,Hindi,mBERT (WordPiece),छात्रों के माइग्रेशन प्रमाणपत्र का काम विश्वविद्यालय का कौन सा विभाग संभालता है?,80,214,27,2.962962962962963,7.925925925925926
+P020,Education,Office lookup,Gujarati,GPT-2 (BPE),વિદ્યાર્થીઓના માઇગ્રેશન સર્ટિફિકેટનું કામ યુનિવર્સિટીનો કયો વિભાગ સંભાળે છે?,76,210,210,0.3619047619047619,1.0
+P020,Education,Office lookup,Gujarati,mT5 (SentencePiece),વિદ્યાર્થીઓના માઇગ્રેશન સર્ટિફિકેટનું કામ યુનિવર્સિટીનો કયો વિભાગ સંભાળે છે?,76,210,32,2.375,6.5625
+P020,Education,Office lookup,Gujarati,mBERT (WordPiece),વિદ્યાર્થીઓના માઇગ્રેશન સર્ટિફિકેટનું કામ યુનિવર્સિટીનો કયો વિભાગ સંભાળે છે?,76,210,49,1.5510204081632653,4.285714285714286
+P020,Education,Office lookup,Marathi,GPT-2 (BPE),विद्यार्थ्यांच्या स्थलांतर प्रमाणपत्राचे काम विद्यापीठाचा कोणता विभाग पाहतो?,76,212,124,0.6129032258064516,1.7096774193548387
+P020,Education,Office lookup,Marathi,mT5 (SentencePiece),विद्यार्थ्यांच्या स्थलांतर प्रमाणपत्राचे काम विद्यापीठाचा कोणता विभाग पाहतो?,76,212,23,3.3043478260869565,9.217391304347826
+P020,Education,Office lookup,Marathi,mBERT (WordPiece),विद्यार्थ्यांच्या स्थलांतर प्रमाणपत्राचे काम विद्यापीठाचा कोणता विभाग पाहतो?,76,212,29,2.6206896551724137,7.310344827586207
+P021,Agriculture,Enquiry,English,GPT-2 (BPE),How can I file an insurance claim if my crops are damaged by heavy rain?,72,72,16,4.5,4.5
+P021,Agriculture,Enquiry,English,mT5 (SentencePiece),How can I file an insurance claim if my crops are damaged by heavy rain?,72,72,22,3.272727272727273,3.272727272727273
+P021,Agriculture,Enquiry,English,mBERT (WordPiece),How can I file an insurance claim if my crops are damaged by heavy rain?,72,72,16,4.5,4.5
+P021,Agriculture,Enquiry,Hindi,GPT-2 (BPE),भारी बारिश से फसल खराब होने पर मैं बीमा क्लेम कैसे दर्ज कर सकता हूँ?,68,174,102,0.6666666666666666,1.7058823529411764
+P021,Agriculture,Enquiry,Hindi,mT5 (SentencePiece),भारी बारिश से फसल खराब होने पर मैं बीमा क्लेम कैसे दर्ज कर सकता हूँ?,68,174,28,2.4285714285714284,6.214285714285714
+P021,Agriculture,Enquiry,Hindi,mBERT (WordPiece),भारी बारिश से फसल खराब होने पर मैं बीमा क्लेम कैसे दर्ज कर सकता हूँ?,68,174,31,2.193548387096774,5.612903225806452
+P021,Agriculture,Enquiry,Gujarati,GPT-2 (BPE),ભારે વરસાદથી પાકને નુકસાન થાય તો હું વીમાનો દાવો કેવી રીતે નોંધાવી શકું?,72,190,190,0.37894736842105264,1.0
+P021,Agriculture,Enquiry,Gujarati,mT5 (SentencePiece),ભારે વરસાદથી પાકને નુકસાન થાય તો હું વીમાનો દાવો કેવી રીતે નોંધાવી શકું?,72,190,36,2.0,5.277777777777778
+P021,Agriculture,Enquiry,Gujarati,mBERT (WordPiece),ભારે વરસાદથી પાકને નુકસાન થાય તો હું વીમાનો દાવો કેવી રીતે નોંધાવી શકું?,72,190,41,1.7560975609756098,4.634146341463414
+P021,Agriculture,Enquiry,Marathi,GPT-2 (BPE),अतिवृष्टीमुळे पिकांचे नुकसान झाल्यास मी विम्याचा दावा कसा दाखल करू शकतो?,72,194,113,0.6371681415929203,1.7168141592920354
+P021,Agriculture,Enquiry,Marathi,mT5 (SentencePiece),अतिवृष्टीमुळे पिकांचे नुकसान झाल्यास मी विम्याचा दावा कसा दाखल करू शकतो?,72,194,29,2.4827586206896552,6.689655172413793
+P021,Agriculture,Enquiry,Marathi,mBERT (WordPiece),अतिवृष्टीमुळे पिकांचे नुकसान झाल्यास मी विम्याचा दावा कसा दाखल करू शकतो?,72,194,37,1.945945945945946,5.243243243243243
+P022,Agriculture,Enquiry,English,GPT-2 (BPE),Where can I find the latest minimum support price for wheat?,60,60,12,5.0,5.0
+P022,Agriculture,Enquiry,English,mT5 (SentencePiece),Where can I find the latest minimum support price for wheat?,60,60,15,4.0,4.0
+P022,Agriculture,Enquiry,English,mBERT (WordPiece),Where can I find the latest minimum support price for wheat?,60,60,12,5.0,5.0
+P022,Agriculture,Enquiry,Hindi,GPT-2 (BPE),मुझे गेहूँ का नवीनतम न्यूनतम समर्थन मूल्य कहाँ मिल सकता है?,59,155,94,0.6276595744680851,1.648936170212766
+P022,Agriculture,Enquiry,Hindi,mT5 (SentencePiece),मुझे गेहूँ का नवीनतम न्यूनतम समर्थन मूल्य कहाँ मिल सकता है?,59,155,25,2.36,6.2
+P022,Agriculture,Enquiry,Hindi,mBERT (WordPiece),मुझे गेहूँ का नवीनतम न्यूनतम समर्थन मूल्य कहाँ मिल सकता है?,59,155,30,1.9666666666666666,5.166666666666667
+P022,Agriculture,Enquiry,Gujarati,GPT-2 (BPE),મને ઘઉંનો તાજેતરનો લઘુત્તમ ટેકાનો ભાવ ક્યાંથી મળી શકે?,54,144,144,0.375,1.0
+P022,Agriculture,Enquiry,Gujarati,mT5 (SentencePiece),મને ઘઉંનો તાજેતરનો લઘુત્તમ ટેકાનો ભાવ ક્યાંથી મળી શકે?,54,144,29,1.8620689655172413,4.9655172413793105
+P022,Agriculture,Enquiry,Gujarati,mBERT (WordPiece),મને ઘઉંનો તાજેતરનો લઘુત્તમ ટેકાનો ભાવ ક્યાંથી મળી શકે?,54,144,30,1.8,4.8
+P022,Agriculture,Enquiry,Marathi,GPT-2 (BPE),मला गव्हाचा नवीनतम किमान आधारभूत भाव कुठे मिळू शकतो?,52,138,81,0.6419753086419753,1.7037037037037037
+P022,Agriculture,Enquiry,Marathi,mT5 (SentencePiece),मला गव्हाचा नवीनतम किमान आधारभूत भाव कुठे मिळू शकतो?,52,138,22,2.3636363636363638,6.2727272727272725
+P022,Agriculture,Enquiry,Marathi,mBERT (WordPiece),मला गव्हाचा नवीनतम किमान आधारभूत भाव कुठे मिळू शकतो?,52,138,28,1.8571428571428572,4.928571428571429
+P023,Agriculture,Complaint,English,GPT-2 (BPE),The fertilizer subsidy is not being reflected in my purchase.,61,61,11,5.545454545454546,5.545454545454546
+P023,Agriculture,Complaint,English,mT5 (SentencePiece),The fertilizer subsidy is not being reflected in my purchase.,61,61,16,3.8125,3.8125
+P023,Agriculture,Complaint,English,mBERT (WordPiece),The fertilizer subsidy is not being reflected in my purchase.,61,61,15,4.066666666666666,4.066666666666666
+P023,Agriculture,Complaint,Hindi,GPT-2 (BPE),मेरी खाद की खरीद में सब्सिडी का लाभ नहीं दिख रहा है।,52,134,78,0.6666666666666666,1.7179487179487178
+P023,Agriculture,Complaint,Hindi,mT5 (SentencePiece),मेरी खाद की खरीद में सब्सिडी का लाभ नहीं दिख रहा है।,52,134,21,2.4761904761904763,6.380952380952381
+P023,Agriculture,Complaint,Hindi,mBERT (WordPiece),मेरी खाद की खरीद में सब्सिडी का लाभ नहीं दिख रहा है।,52,134,23,2.260869565217391,5.826086956521739
+P023,Agriculture,Complaint,Gujarati,GPT-2 (BPE),મારી ખાતરની ખરીદીમાં સબસિડીનો લાભ દેખાતો નથી.,45,121,121,0.371900826446281,1.0
+P023,Agriculture,Complaint,Gujarati,mT5 (SentencePiece),મારી ખાતરની ખરીદીમાં સબસિડીનો લાભ દેખાતો નથી.,45,121,22,2.0454545454545454,5.5
+P023,Agriculture,Complaint,Gujarati,mBERT (WordPiece),મારી ખાતરની ખરીદીમાં સબસિડીનો લાભ દેખાતો નથી.,45,121,26,1.7307692307692308,4.653846153846154
+P023,Agriculture,Complaint,Marathi,GPT-2 (BPE),माझ्या खत खरेदीमध्ये अनुदानाचा लाभ दिसत नाही.,45,121,70,0.6428571428571429,1.7285714285714286
+P023,Agriculture,Complaint,Marathi,mT5 (SentencePiece),माझ्या खत खरेदीमध्ये अनुदानाचा लाभ दिसत नाही.,45,121,18,2.5,6.722222222222222
+P023,Agriculture,Complaint,Marathi,mBERT (WordPiece),माझ्या खत खरेदीमध्ये अनुदानाचा लाभ दिसत नाही.,45,121,21,2.142857142857143,5.761904761904762
+P024,Agriculture,Enquiry,English,GPT-2 (BPE),What is the interest rate on a crop loan from a cooperative bank?,65,65,14,4.642857142857143,4.642857142857143
+P024,Agriculture,Enquiry,English,mT5 (SentencePiece),What is the interest rate on a crop loan from a cooperative bank?,65,65,18,3.611111111111111,3.611111111111111
+P024,Agriculture,Enquiry,English,mBERT (WordPiece),What is the interest rate on a crop loan from a cooperative bank?,65,65,15,4.333333333333333,4.333333333333333
+P024,Agriculture,Enquiry,Hindi,GPT-2 (BPE),सहकारी बैंक से फसल ऋण लेने पर ब्याज दर कितनी है?,48,122,73,0.6575342465753424,1.6712328767123288
+P024,Agriculture,Enquiry,Hindi,mT5 (SentencePiece),सहकारी बैंक से फसल ऋण लेने पर ब्याज दर कितनी है?,48,122,21,2.2857142857142856,5.809523809523809
+P024,Agriculture,Enquiry,Hindi,mBERT (WordPiece),सहकारी बैंक से फसल ऋण लेने पर ब्याज दर कितनी है?,48,122,23,2.0869565217391304,5.304347826086956
+P024,Agriculture,Enquiry,Gujarati,GPT-2 (BPE),સહકારી બેંકમાંથી પાક ધિરાણ લેવા પર વ્યાજ દર કેટલો છે?,53,139,139,0.381294964028777,1.0
+P024,Agriculture,Enquiry,Gujarati,mT5 (SentencePiece),સહકારી બેંકમાંથી પાક ધિરાણ લેવા પર વ્યાજ દર કેટલો છે?,53,139,21,2.5238095238095237,6.619047619047619
+P024,Agriculture,Enquiry,Gujarati,mBERT (WordPiece),સહકારી બેંકમાંથી પાક ધિરાણ લેવા પર વ્યાજ દર કેટલો છે?,53,139,30,1.7666666666666666,4.633333333333334
+P024,Agriculture,Enquiry,Marathi,GPT-2 (BPE),सहकारी बँकेकडून पीक कर्ज घेतल्यास व्याजदर किती आहे?,51,137,84,0.6071428571428571,1.630952380952381
+P024,Agriculture,Enquiry,Marathi,mT5 (SentencePiece),सहकारी बँकेकडून पीक कर्ज घेतल्यास व्याजदर किती आहे?,51,137,21,2.4285714285714284,6.523809523809524
+P024,Agriculture,Enquiry,Marathi,mBERT (WordPiece),सहकारी बँकेकडून पीक कर्ज घेतल्यास व्याजदर किती आहे?,51,137,24,2.125,5.708333333333333
+P025,Agriculture,Office lookup,English,GPT-2 (BPE),Where should I go to report crop damage and request an inspection?,66,66,13,5.076923076923077,5.076923076923077
+P025,Agriculture,Office lookup,English,mT5 (SentencePiece),Where should I go to report crop damage and request an inspection?,66,66,17,3.8823529411764706,3.8823529411764706
+P025,Agriculture,Office lookup,English,mBERT (WordPiece),Where should I go to report crop damage and request an inspection?,66,66,13,5.076923076923077,5.076923076923077
+P025,Agriculture,Office lookup,Hindi,GPT-2 (BPE),फसल के नुकसान की सूचना देने और निरीक्षण का अनुरोध करने के लिए मुझे कहाँ जाना चाहिए?,83,215,126,0.6587301587301587,1.7063492063492063
+P025,Agriculture,Office lookup,Hindi,mT5 (SentencePiece),फसल के नुकसान की सूचना देने और निरीक्षण का अनुरोध करने के लिए मुझे कहाँ जाना चाहिए?,83,215,34,2.4411764705882355,6.323529411764706
+P025,Agriculture,Office lookup,Hindi,mBERT (WordPiece),फसल के नुकसान की सूचना देने और निरीक्षण का अनुरोध करने के लिए मुझे कहाँ जाना चाहिए?,83,215,34,2.4411764705882355,6.323529411764706
+P025,Agriculture,Office lookup,Gujarati,GPT-2 (BPE),પાકના નુકસાનની જાણ કરવા અને તપાસની વિનંતી કરવા માટે મારે ક્યાં જવું જોઈએ?,73,193,193,0.37823834196891193,1.0
+P025,Agriculture,Office lookup,Gujarati,mT5 (SentencePiece),પાકના નુકસાનની જાણ કરવા અને તપાસની વિનંતી કરવા માટે મારે ક્યાં જવું જોઈએ?,73,193,33,2.212121212121212,5.848484848484849
+P025,Agriculture,Office lookup,Gujarati,mBERT (WordPiece),પાકના નુકસાનની જાણ કરવા અને તપાસની વિનંતી કરવા માટે મારે ક્યાં જવું જોઈએ?,73,193,35,2.085714285714286,5.514285714285714
+P025,Agriculture,Office lookup,Marathi,GPT-2 (BPE),पिकांच्या नुकसानीची माहिती देण्यासाठी आणि पाहणीची विनंती करण्यासाठी मी कुठे जावे?,81,221,131,0.6183206106870229,1.6870229007633588
+P025,Agriculture,Office lookup,Marathi,mT5 (SentencePiece),पिकांच्या नुकसानीची माहिती देण्यासाठी आणि पाहणीची विनंती करण्यासाठी मी कुठे जावे?,81,221,27,3.0,8.185185185185185
+P025,Agriculture,Office lookup,Marathi,mBERT (WordPiece),पिकांच्या नुकसानीची माहिती देण्यासाठी आणि पाहणीची विनंती करण्यासाठी मी कुठे जावे?,81,221,31,2.6129032258064515,7.129032258064516
+P026,Civic services,Enquiry,English,GPT-2 (BPE),How can I update the address on my Aadhaar card?,48,48,11,4.363636363636363,4.363636363636363
+P026,Civic services,Enquiry,English,mT5 (SentencePiece),How can I update the address on my Aadhaar card?,48,48,13,3.6923076923076925,3.6923076923076925
+P026,Civic services,Enquiry,English,mBERT (WordPiece),How can I update the address on my Aadhaar card?,48,48,13,3.6923076923076925,3.6923076923076925
+P026,Civic services,Enquiry,Hindi,GPT-2 (BPE),मैं अपने आधार कार्ड पर पता कैसे अपडेट कर सकता हूँ?,50,128,75,0.6666666666666666,1.7066666666666668
+P026,Civic services,Enquiry,Hindi,mT5 (SentencePiece),मैं अपने आधार कार्ड पर पता कैसे अपडेट कर सकता हूँ?,50,128,22,2.272727272727273,5.818181818181818
+P026,Civic services,Enquiry,Hindi,mBERT (WordPiece),मैं अपने आधार कार्ड पर पता कैसे अपडेट कर सकता हूँ?,50,128,21,2.380952380952381,6.095238095238095
+P026,Civic services,Enquiry,Gujarati,GPT-2 (BPE),હું મારા આધાર કાર્ડમાં સરનામું કેવી રીતે અપડેટ કરી શકું?,56,148,148,0.3783783783783784,1.0
+P026,Civic services,Enquiry,Gujarati,mT5 (SentencePiece),હું મારા આધાર કાર્ડમાં સરનામું કેવી રીતે અપડેટ કરી શકું?,56,148,23,2.4347826086956523,6.434782608695652
+P026,Civic services,Enquiry,Gujarati,mBERT (WordPiece),હું મારા આધાર કાર્ડમાં સરનામું કેવી રીતે અપડેટ કરી શકું?,56,148,29,1.9310344827586208,5.103448275862069
+P026,Civic services,Enquiry,Marathi,GPT-2 (BPE),मी माझ्या आधार कार्डवरील पत्ता कसा अपडेट करू शकतो?,50,132,77,0.6493506493506493,1.7142857142857142
+P026,Civic services,Enquiry,Marathi,mT5 (SentencePiece),मी माझ्या आधार कार्डवरील पत्ता कसा अपडेट करू शकतो?,50,132,21,2.380952380952381,6.285714285714286
+P026,Civic services,Enquiry,Marathi,mBERT (WordPiece),मी माझ्या आधार कार्डवरील पत्ता कसा अपडेट करू शकतो?,50,132,23,2.1739130434782608,5.739130434782608
+P027,Civic services,Enquiry,English,GPT-2 (BPE),How can I apply for a birth certificate online?,47,47,10,4.7,4.7
+P027,Civic services,Enquiry,English,mT5 (SentencePiece),How can I apply for a birth certificate online?,47,47,12,3.9166666666666665,3.9166666666666665
+P027,Civic services,Enquiry,English,mBERT (WordPiece),How can I apply for a birth certificate online?,47,47,10,4.7,4.7
+P027,Civic services,Enquiry,Hindi,GPT-2 (BPE),मैं जन्म प्रमाणपत्र के लिए ऑनलाइन आवेदन कैसे कर सकता हूँ?,57,149,90,0.6333333333333333,1.6555555555555554
+P027,Civic services,Enquiry,Hindi,mT5 (SentencePiece),मैं जन्म प्रमाणपत्र के लिए ऑनलाइन आवेदन कैसे कर सकता हूँ?,57,149,23,2.4782608695652173,6.478260869565218
+P027,Civic services,Enquiry,Hindi,mBERT (WordPiece),मैं जन्म प्रमाणपत्र के लिए ऑनलाइन आवेदन कैसे कर सकता हूँ?,57,149,24,2.375,6.208333333333333
+P027,Civic services,Enquiry,Gujarati,GPT-2 (BPE),હું જન્મ પ્રમાણપત્ર માટે ઑનલાઇન અરજી કેવી રીતે કરી શકું?,56,148,148,0.3783783783783784,1.0
+P027,Civic services,Enquiry,Gujarati,mT5 (SentencePiece),હું જન્મ પ્રમાણપત્ર માટે ઑનલાઇન અરજી કેવી રીતે કરી શકું?,56,148,25,2.24,5.92
+P027,Civic services,Enquiry,Gujarati,mBERT (WordPiece),હું જન્મ પ્રમાણપત્ર માટે ઑનલાઇન અરજી કેવી રીતે કરી શકું?,56,148,29,1.9310344827586208,5.103448275862069
+P027,Civic services,Enquiry,Marathi,GPT-2 (BPE),मी जन्म प्रमाणपत्रासाठी ऑनलाइन अर्ज कसा करू शकतो?,49,131,78,0.6282051282051282,1.6794871794871795
+P027,Civic services,Enquiry,Marathi,mT5 (SentencePiece),मी जन्म प्रमाणपत्रासाठी ऑनलाइन अर्ज कसा करू शकतो?,49,131,18,2.7222222222222223,7.277777777777778
+P027,Civic services,Enquiry,Marathi,mBERT (WordPiece),मी जन्म प्रमाणपत्रासाठी ऑनलाइन अर्ज कसा करू शकतो?,49,131,22,2.227272727272727,5.954545454545454
+P028,Civic services,Complaint,English,GPT-2 (BPE),My electricity bill is much higher than usual this month.,57,57,11,5.181818181818182,5.181818181818182
+P028,Civic services,Complaint,English,mT5 (SentencePiece),My electricity bill is much higher than usual this month.,57,57,14,4.071428571428571,4.071428571428571
+P028,Civic services,Complaint,English,mBERT (WordPiece),My electricity bill is much higher than usual this month.,57,57,11,5.181818181818182,5.181818181818182
+P028,Civic services,Complaint,Hindi,GPT-2 (BPE),इस महीने मेरा बिजली का बिल सामान्य से बहुत अधिक आया है।,55,143,83,0.6626506024096386,1.7228915662650603
+P028,Civic services,Complaint,Hindi,mT5 (SentencePiece),इस महीने मेरा बिजली का बिल सामान्य से बहुत अधिक आया है।,55,143,21,2.619047619047619,6.809523809523809
+P028,Civic services,Complaint,Hindi,mBERT (WordPiece),इस महीने मेरा बिजली का बिल सामान्य से बहुत अधिक आया है।,55,143,21,2.619047619047619,6.809523809523809
+P028,Civic services,Complaint,Gujarati,GPT-2 (BPE),આ મહિને મારું વીજળીનું બિલ સામાન્ય કરતાં ઘણું વધારે આવ્યું છે.,62,164,164,0.3780487804878049,1.0
+P028,Civic services,Complaint,Gujarati,mT5 (SentencePiece),આ મહિને મારું વીજળીનું બિલ સામાન્ય કરતાં ઘણું વધારે આવ્યું છે.,62,164,27,2.2962962962962963,6.074074074074074
+P028,Civic services,Complaint,Gujarati,mBERT (WordPiece),આ મહિને મારું વીજળીનું બિલ સામાન્ય કરતાં ઘણું વધારે આવ્યું છે.,62,164,28,2.2142857142857144,5.857142857142857
+P028,Civic services,Complaint,Marathi,GPT-2 (BPE),या महिन्यात माझे वीज बिल नेहमीपेक्षा खूप जास्त आले आहे.,55,145,86,0.6395348837209303,1.686046511627907
+P028,Civic services,Complaint,Marathi,mT5 (SentencePiece),या महिन्यात माझे वीज बिल नेहमीपेक्षा खूप जास्त आले आहे.,55,145,23,2.391304347826087,6.304347826086956
+P028,Civic services,Complaint,Marathi,mBERT (WordPiece),या महिन्यात माझे वीज बिल नेहमीपेक्षा खूप जास्त आले आहे.,55,145,26,2.1153846153846154,5.576923076923077
+P029,Civic services,Office lookup,English,GPT-2 (BPE),Where can I apply for a new ration card?,40,40,10,4.0,4.0
+P029,Civic services,Office lookup,English,mT5 (SentencePiece),Where can I apply for a new ration card?,40,40,14,2.857142857142857,2.857142857142857
+P029,Civic services,Office lookup,English,mBERT (WordPiece),Where can I apply for a new ration card?,40,40,11,3.6363636363636362,3.6363636363636362
+P029,Civic services,Office lookup,Hindi,GPT-2 (BPE),मैं नए राशन कार्ड के लिए कहाँ आवेदन कर सकता हूँ?,48,122,71,0.676056338028169,1.7183098591549295
+P029,Civic services,Office lookup,Hindi,mT5 (SentencePiece),मैं नए राशन कार्ड के लिए कहाँ आवेदन कर सकता हूँ?,48,122,23,2.0869565217391304,5.304347826086956
+P029,Civic services,Office lookup,Hindi,mBERT (WordPiece),मैं नए राशन कार्ड के लिए कहाँ आवेदन कर सकता हूँ?,48,122,21,2.2857142857142856,5.809523809523809
+P029,Civic services,Office lookup,Gujarati,GPT-2 (BPE),હું નવા રેશન કાર્ડ માટે ક્યાં અરજી કરી શકું?,44,114,114,0.38596491228070173,1.0
+P029,Civic services,Office lookup,Gujarati,mT5 (SentencePiece),હું નવા રેશન કાર્ડ માટે ક્યાં અરજી કરી શકું?,44,114,20,2.2,5.7
+P029,Civic services,Office lookup,Gujarati,mBERT (WordPiece),હું નવા રેશન કાર્ડ માટે ક્યાં અરજી કરી શકું?,44,114,21,2.0952380952380953,5.428571428571429
+P029,Civic services,Office lookup,Marathi,GPT-2 (BPE),मी नवीन रेशन कार्डसाठी कुठे अर्ज करू शकतो?,42,110,67,0.6268656716417911,1.6417910447761195
+P029,Civic services,Office lookup,Marathi,mT5 (SentencePiece),मी नवीन रेशन कार्डसाठी कुठे अर्ज करू शकतो?,42,110,18,2.3333333333333335,6.111111111111111
+P029,Civic services,Office lookup,Marathi,mBERT (WordPiece),मी नवीन रेशन कार्डसाठी कुठे अर्ज करू शकतो?,42,110,21,2.0,5.238095238095238
+P030,Civic services,Complaint,English,GPT-2 (BPE),The garbage has not been collected from my street for the past three days.,74,74,15,4.933333333333334,4.933333333333334
+P030,Civic services,Complaint,English,mT5 (SentencePiece),The garbage has not been collected from my street for the past three days.,74,74,17,4.352941176470588,4.352941176470588
+P030,Civic services,Complaint,English,mBERT (WordPiece),The garbage has not been collected from my street for the past three days.,74,74,17,4.352941176470588,4.352941176470588
+P030,Civic services,Complaint,Hindi,GPT-2 (BPE),पिछले तीन दिनों से मेरी गली से कचरा नहीं उठाया गया है।,54,140,82,0.6585365853658537,1.7073170731707317
+P030,Civic services,Complaint,Hindi,mT5 (SentencePiece),पिछले तीन दिनों से मेरी गली से कचरा नहीं उठाया गया है।,54,140,23,2.347826086956522,6.086956521739131
+P030,Civic services,Complaint,Hindi,mBERT (WordPiece),पिछले तीन दिनों से मेरी गली से कचरा नहीं उठाया गया है।,54,140,23,2.347826086956522,6.086956521739131
+P030,Civic services,Complaint,Gujarati,GPT-2 (BPE),છેલ્લા ત્રણ દિવસથી મારી શેરીમાંથી કચરો ઉપાડવામાં આવ્યો નથી.,59,159,159,0.3710691823899371,1.0
+P030,Civic services,Complaint,Gujarati,mT5 (SentencePiece),છેલ્લા ત્રણ દિવસથી મારી શેરીમાંથી કચરો ઉપાડવામાં આવ્યો નથી.,59,159,24,2.4583333333333335,6.625
+P030,Civic services,Complaint,Gujarati,mBERT (WordPiece),છેલ્લા ત્રણ દિવસથી મારી શેરીમાંથી કચરો ઉપાડવામાં આવ્યો નથી.,59,159,25,2.36,6.36
+P030,Civic services,Complaint,Marathi,GPT-2 (BPE),गेल्या तीन दिवसांपासून माझ्या रस्त्यावरून कचरा उचललेला नाही.,60,164,96,0.625,1.7083333333333333
+P030,Civic services,Complaint,Marathi,mT5 (SentencePiece),गेल्या तीन दिवसांपासून माझ्या रस्त्यावरून कचरा उचललेला नाही.,60,164,23,2.608695652173913,7.130434782608695
+P030,Civic services,Complaint,Marathi,mBERT (WordPiece),गेल्या तीन दिवसांपासून माझ्या रस्त्यावरून कचरा उचललेला नाही.,60,164,27,2.2222222222222223,6.074074074074074

@@ -1,0 +1,6 @@
+﻿sentence_id,domain,intent_category,language,tokenizer,sentence,char_count,byte_count,token_count,chars_per_token,bytes_per_token
+P018,Education,Complaint,Gujarati,GPT-2 (BPE),"મારી શિષ્યવૃત્તિની અરજી નકારી કાઢવામાં આવી છે, પરંતુ મને તેનું કારણ જણાવવામાં આવ્યું નથી.",89,237,237,0.3755274261603376,1.0
+P003,Government,Enquiry,Gujarati,GPT-2 (BPE),મેં ગયા મહિને સરકારી શિષ્યવૃત્તિ માટે અરજી કરી હતી. હું તેની સ્થિતિ કેવી રીતે તપાસી શકું?,89,233,233,0.38197424892703863,1.0
+P011,Healthcare,Enquiry,Gujarati,GPT-2 (BPE),સરકારી હોસ્પિટલમાં ડૉક્ટરને મળવા માટે હું એપોઇન્ટમેન્ટ કેવી રીતે બુક કરી શકું?,78,210,210,0.37142857142857144,1.0
+P020,Education,Office lookup,Gujarati,GPT-2 (BPE),વિદ્યાર્થીઓના માઇગ્રેશન સર્ટિફિકેટનું કામ યુનિવર્સિટીનો કયો વિભાગ સંભાળે છે?,76,210,210,0.3619047619047619,1.0
+P004,Government,Complaint,Gujarati,GPT-2 (BPE),"મારી સબસિડી મંજૂર થઈ ગઈ છે, પરંતુ પૈસા હજી સુધી મારા બેંક ખાતામાં જમા થયા નથી.",78,200,200,0.39,1.0

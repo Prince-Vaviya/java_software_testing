@@ -1,0 +1,181 @@
+﻿model,sentence_id,language,similarity_type,similarity
+Multilingual MiniLM,P001,Hindi,Cross-lingual matched,0.6271200180053711
+Multilingual MiniLM,P002,Hindi,Cross-lingual matched,0.7983875274658203
+Multilingual MiniLM,P003,Hindi,Cross-lingual matched,0.9153600335121155
+Multilingual MiniLM,P004,Hindi,Cross-lingual matched,0.7907613515853882
+Multilingual MiniLM,P005,Hindi,Cross-lingual matched,0.927566647529602
+Multilingual MiniLM,P006,Hindi,Cross-lingual matched,0.8635841012001038
+Multilingual MiniLM,P007,Hindi,Cross-lingual matched,0.8883116841316223
+Multilingual MiniLM,P008,Hindi,Cross-lingual matched,0.9489015340805054
+Multilingual MiniLM,P009,Hindi,Cross-lingual matched,0.8831747770309448
+Multilingual MiniLM,P010,Hindi,Cross-lingual matched,0.9040508270263672
+Multilingual MiniLM,P011,Hindi,Cross-lingual matched,0.9184702038764954
+Multilingual MiniLM,P012,Hindi,Cross-lingual matched,0.8406494855880737
+Multilingual MiniLM,P013,Hindi,Cross-lingual matched,0.9208787679672241
+Multilingual MiniLM,P014,Hindi,Cross-lingual matched,0.958276093006134
+Multilingual MiniLM,P015,Hindi,Cross-lingual matched,0.8810969591140747
+Multilingual MiniLM,P016,Hindi,Cross-lingual matched,0.9020875692367554
+Multilingual MiniLM,P017,Hindi,Cross-lingual matched,0.8029438257217407
+Multilingual MiniLM,P018,Hindi,Cross-lingual matched,0.9421252012252808
+Multilingual MiniLM,P019,Hindi,Cross-lingual matched,0.9527454376220703
+Multilingual MiniLM,P020,Hindi,Cross-lingual matched,0.7118986248970032
+Multilingual MiniLM,P021,Hindi,Cross-lingual matched,0.8752570152282715
+Multilingual MiniLM,P022,Hindi,Cross-lingual matched,0.9190542697906494
+Multilingual MiniLM,P023,Hindi,Cross-lingual matched,0.5878227949142456
+Multilingual MiniLM,P024,Hindi,Cross-lingual matched,0.8940297961235046
+Multilingual MiniLM,P025,Hindi,Cross-lingual matched,0.8669404983520508
+Multilingual MiniLM,P026,Hindi,Cross-lingual matched,0.5721390843391418
+Multilingual MiniLM,P027,Hindi,Cross-lingual matched,0.9295244216918945
+Multilingual MiniLM,P028,Hindi,Cross-lingual matched,0.904177188873291
+Multilingual MiniLM,P029,Hindi,Cross-lingual matched,0.8204559087753296
+Multilingual MiniLM,P030,Hindi,Cross-lingual matched,0.8409101963043213
+Multilingual MiniLM,P001,Gujarati,Cross-lingual matched,0.5334330201148987
+Multilingual MiniLM,P002,Gujarati,Cross-lingual matched,0.5301371812820435
+Multilingual MiniLM,P003,Gujarati,Cross-lingual matched,0.7603961229324341
+Multilingual MiniLM,P004,Gujarati,Cross-lingual matched,0.7604528069496155
+Multilingual MiniLM,P005,Gujarati,Cross-lingual matched,0.176772341132164
+Multilingual MiniLM,P006,Gujarati,Cross-lingual matched,0.8509490489959717
+Multilingual MiniLM,P007,Gujarati,Cross-lingual matched,0.9166097044944763
+Multilingual MiniLM,P008,Gujarati,Cross-lingual matched,0.8778142929077148
+Multilingual MiniLM,P009,Gujarati,Cross-lingual matched,0.7140976190567017
+Multilingual MiniLM,P010,Gujarati,Cross-lingual matched,0.8651519417762756
+Multilingual MiniLM,P011,Gujarati,Cross-lingual matched,0.4689369201660156
+Multilingual MiniLM,P012,Gujarati,Cross-lingual matched,0.34613028168678284
+Multilingual MiniLM,P013,Gujarati,Cross-lingual matched,0.7962703704833984
+Multilingual MiniLM,P014,Gujarati,Cross-lingual matched,0.4729783833026886
+Multilingual MiniLM,P015,Gujarati,Cross-lingual matched,0.8039841651916504
+Multilingual MiniLM,P016,Gujarati,Cross-lingual matched,0.38232409954071045
+Multilingual MiniLM,P017,Gujarati,Cross-lingual matched,0.6719030141830444
+Multilingual MiniLM,P018,Gujarati,Cross-lingual matched,0.16053108870983124
+Multilingual MiniLM,P019,Gujarati,Cross-lingual matched,0.8213688731193542
+Multilingual MiniLM,P020,Gujarati,Cross-lingual matched,0.3576739430427551
+Multilingual MiniLM,P021,Gujarati,Cross-lingual matched,0.37919774651527405
+Multilingual MiniLM,P022,Gujarati,Cross-lingual matched,0.39410772919654846
+Multilingual MiniLM,P023,Gujarati,Cross-lingual matched,0.1662917137145996
+Multilingual MiniLM,P024,Gujarati,Cross-lingual matched,0.7637689113616943
+Multilingual MiniLM,P025,Gujarati,Cross-lingual matched,0.2506718635559082
+Multilingual MiniLM,P026,Gujarati,Cross-lingual matched,0.6712771058082581
+Multilingual MiniLM,P027,Gujarati,Cross-lingual matched,0.6242349743843079
+Multilingual MiniLM,P028,Gujarati,Cross-lingual matched,0.3202282786369324
+Multilingual MiniLM,P029,Gujarati,Cross-lingual matched,0.6086199283599854
+Multilingual MiniLM,P030,Gujarati,Cross-lingual matched,0.8493927121162415
+Multilingual MiniLM,P001,Marathi,Cross-lingual matched,0.6915273666381836
+Multilingual MiniLM,P002,Marathi,Cross-lingual matched,0.776580810546875
+Multilingual MiniLM,P003,Marathi,Cross-lingual matched,0.7746404409408569
+Multilingual MiniLM,P004,Marathi,Cross-lingual matched,0.8383813500404358
+Multilingual MiniLM,P005,Marathi,Cross-lingual matched,0.2619486153125763
+Multilingual MiniLM,P006,Marathi,Cross-lingual matched,0.8117963075637817
+Multilingual MiniLM,P007,Marathi,Cross-lingual matched,0.575294017791748
+Multilingual MiniLM,P008,Marathi,Cross-lingual matched,0.8312660455703735
+Multilingual MiniLM,P009,Marathi,Cross-lingual matched,0.7473007440567017
+Multilingual MiniLM,P010,Marathi,Cross-lingual matched,0.9514644145965576
+Multilingual MiniLM,P011,Marathi,Cross-lingual matched,0.8648864030838013
+Multilingual MiniLM,P012,Marathi,Cross-lingual matched,0.7030987739562988
+Multilingual MiniLM,P013,Marathi,Cross-lingual matched,0.9416916966438293
+Multilingual MiniLM,P014,Marathi,Cross-lingual matched,0.9252897500991821
+Multilingual MiniLM,P015,Marathi,Cross-lingual matched,0.8357236385345459
+Multilingual MiniLM,P016,Marathi,Cross-lingual matched,0.8668534159660339
+Multilingual MiniLM,P017,Marathi,Cross-lingual matched,0.799978494644165
+Multilingual MiniLM,P018,Marathi,Cross-lingual matched,0.9079137444496155
+Multilingual MiniLM,P019,Marathi,Cross-lingual matched,0.9092201590538025
+Multilingual MiniLM,P020,Marathi,Cross-lingual matched,0.7580397725105286
+Multilingual MiniLM,P021,Marathi,Cross-lingual matched,0.5013021230697632
+Multilingual MiniLM,P022,Marathi,Cross-lingual matched,0.5390198230743408
+Multilingual MiniLM,P023,Marathi,Cross-lingual matched,0.6094725131988525
+Multilingual MiniLM,P024,Marathi,Cross-lingual matched,0.681018590927124
+Multilingual MiniLM,P025,Marathi,Cross-lingual matched,0.6613219976425171
+Multilingual MiniLM,P026,Marathi,Cross-lingual matched,0.7481438517570496
+Multilingual MiniLM,P027,Marathi,Cross-lingual matched,0.8837499618530273
+Multilingual MiniLM,P028,Marathi,Cross-lingual matched,0.9047971963882446
+Multilingual MiniLM,P029,Marathi,Cross-lingual matched,0.8111468553543091
+Multilingual MiniLM,P030,Marathi,Cross-lingual matched,0.9069230556488037
+LaBSE,P001,Hindi,Cross-lingual matched,0.7787251472473145
+LaBSE,P002,Hindi,Cross-lingual matched,0.8898664116859436
+LaBSE,P003,Hindi,Cross-lingual matched,0.8378536105155945
+LaBSE,P004,Hindi,Cross-lingual matched,0.8331722021102905
+LaBSE,P005,Hindi,Cross-lingual matched,0.8574416041374207
+LaBSE,P006,Hindi,Cross-lingual matched,0.9068265557289124
+LaBSE,P007,Hindi,Cross-lingual matched,0.8615529537200928
+LaBSE,P008,Hindi,Cross-lingual matched,0.9080134630203247
+LaBSE,P009,Hindi,Cross-lingual matched,0.8253803849220276
+LaBSE,P010,Hindi,Cross-lingual matched,0.8991086483001709
+LaBSE,P011,Hindi,Cross-lingual matched,0.9083170890808105
+LaBSE,P012,Hindi,Cross-lingual matched,0.8717138767242432
+LaBSE,P013,Hindi,Cross-lingual matched,0.9264441132545471
+LaBSE,P014,Hindi,Cross-lingual matched,0.8433111906051636
+LaBSE,P015,Hindi,Cross-lingual matched,0.8825927972793579
+LaBSE,P016,Hindi,Cross-lingual matched,0.898434579372406
+LaBSE,P017,Hindi,Cross-lingual matched,0.8284062147140503
+LaBSE,P018,Hindi,Cross-lingual matched,0.8657039403915405
+LaBSE,P019,Hindi,Cross-lingual matched,0.903137743473053
+LaBSE,P020,Hindi,Cross-lingual matched,0.8625528812408447
+LaBSE,P021,Hindi,Cross-lingual matched,0.8586091995239258
+LaBSE,P022,Hindi,Cross-lingual matched,0.895506739616394
+LaBSE,P023,Hindi,Cross-lingual matched,0.7494519948959351
+LaBSE,P024,Hindi,Cross-lingual matched,0.8700001239776611
+LaBSE,P025,Hindi,Cross-lingual matched,0.8441421985626221
+LaBSE,P026,Hindi,Cross-lingual matched,0.8781188726425171
+LaBSE,P027,Hindi,Cross-lingual matched,0.8894507884979248
+LaBSE,P028,Hindi,Cross-lingual matched,0.867297351360321
+LaBSE,P029,Hindi,Cross-lingual matched,0.849608302116394
+LaBSE,P030,Hindi,Cross-lingual matched,0.878680944442749
+LaBSE,P001,Gujarati,Cross-lingual matched,0.8339326977729797
+LaBSE,P002,Gujarati,Cross-lingual matched,0.8982897996902466
+LaBSE,P003,Gujarati,Cross-lingual matched,0.8632259964942932
+LaBSE,P004,Gujarati,Cross-lingual matched,0.8319172859191895
+LaBSE,P005,Gujarati,Cross-lingual matched,0.8688068389892578
+LaBSE,P006,Gujarati,Cross-lingual matched,0.920866072177887
+LaBSE,P007,Gujarati,Cross-lingual matched,0.8721938133239746
+LaBSE,P008,Gujarati,Cross-lingual matched,0.9085260629653931
+LaBSE,P009,Gujarati,Cross-lingual matched,0.8295358419418335
+LaBSE,P010,Gujarati,Cross-lingual matched,0.8919371366500854
+LaBSE,P011,Gujarati,Cross-lingual matched,0.906652569770813
+LaBSE,P012,Gujarati,Cross-lingual matched,0.8722641468048096
+LaBSE,P013,Gujarati,Cross-lingual matched,0.9306842088699341
+LaBSE,P014,Gujarati,Cross-lingual matched,0.8471739292144775
+LaBSE,P015,Gujarati,Cross-lingual matched,0.8756980299949646
+LaBSE,P016,Gujarati,Cross-lingual matched,0.9057911038398743
+LaBSE,P017,Gujarati,Cross-lingual matched,0.84018874168396
+LaBSE,P018,Gujarati,Cross-lingual matched,0.8901689052581787
+LaBSE,P019,Gujarati,Cross-lingual matched,0.920928418636322
+LaBSE,P020,Gujarati,Cross-lingual matched,0.8557519912719727
+LaBSE,P021,Gujarati,Cross-lingual matched,0.8979986906051636
+LaBSE,P022,Gujarati,Cross-lingual matched,0.8953626155853271
+LaBSE,P023,Gujarati,Cross-lingual matched,0.8034482002258301
+LaBSE,P024,Gujarati,Cross-lingual matched,0.8847311735153198
+LaBSE,P025,Gujarati,Cross-lingual matched,0.877698540687561
+LaBSE,P026,Gujarati,Cross-lingual matched,0.8867063522338867
+LaBSE,P027,Gujarati,Cross-lingual matched,0.9060688018798828
+LaBSE,P028,Gujarati,Cross-lingual matched,0.8942163586616516
+LaBSE,P029,Gujarati,Cross-lingual matched,0.8601356744766235
+LaBSE,P030,Gujarati,Cross-lingual matched,0.8714393973350525
+LaBSE,P001,Marathi,Cross-lingual matched,0.8092470169067383
+LaBSE,P002,Marathi,Cross-lingual matched,0.9043405055999756
+LaBSE,P003,Marathi,Cross-lingual matched,0.8759395480155945
+LaBSE,P004,Marathi,Cross-lingual matched,0.8290058374404907
+LaBSE,P005,Marathi,Cross-lingual matched,0.8808308839797974
+LaBSE,P006,Marathi,Cross-lingual matched,0.9156317710876465
+LaBSE,P007,Marathi,Cross-lingual matched,0.8799602389335632
+LaBSE,P008,Marathi,Cross-lingual matched,0.9150047302246094
+LaBSE,P009,Marathi,Cross-lingual matched,0.8370667695999146
+LaBSE,P010,Marathi,Cross-lingual matched,0.896969199180603
+LaBSE,P011,Marathi,Cross-lingual matched,0.907872200012207
+LaBSE,P012,Marathi,Cross-lingual matched,0.9160822629928589
+LaBSE,P013,Marathi,Cross-lingual matched,0.9282388687133789
+LaBSE,P014,Marathi,Cross-lingual matched,0.8847203254699707
+LaBSE,P015,Marathi,Cross-lingual matched,0.8924387097358704
+LaBSE,P016,Marathi,Cross-lingual matched,0.9077575206756592
+LaBSE,P017,Marathi,Cross-lingual matched,0.8599839210510254
+LaBSE,P018,Marathi,Cross-lingual matched,0.9082150459289551
+LaBSE,P019,Marathi,Cross-lingual matched,0.910608172416687
+LaBSE,P020,Marathi,Cross-lingual matched,0.864901602268219
+LaBSE,P021,Marathi,Cross-lingual matched,0.8932631015777588
+LaBSE,P022,Marathi,Cross-lingual matched,0.8456709980964661
+LaBSE,P023,Marathi,Cross-lingual matched,0.8003807067871094
+LaBSE,P024,Marathi,Cross-lingual matched,0.8835619688034058
+LaBSE,P025,Marathi,Cross-lingual matched,0.8724653124809265
+LaBSE,P026,Marathi,Cross-lingual matched,0.9036057591438293
+LaBSE,P027,Marathi,Cross-lingual matched,0.9118013978004456
+LaBSE,P028,Marathi,Cross-lingual matched,0.9034937620162964
+LaBSE,P029,Marathi,Cross-lingual matched,0.8767478466033936
+LaBSE,P030,Marathi,Cross-lingual matched,0.877159833908081
