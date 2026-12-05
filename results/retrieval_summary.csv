@@ -1,7 +1,0 @@
-﻿model,language,total_queries,rank_1_accuracy,rank_3_accuracy
-LaBSE,Gujarati,30,100.0,100.0
-LaBSE,Hindi,30,100.0,100.0
-LaBSE,Marathi,30,100.0,100.0
-Multilingual MiniLM,Gujarati,30,86.67,90.0
-Multilingual MiniLM,Hindi,30,100.0,100.0
-Multilingual MiniLM,Marathi,30,93.33,96.67

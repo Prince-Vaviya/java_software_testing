@@ -1,50 +1,45 @@
+# English → Hindi Query Translator
 
-# Case Study 81
-## Language Preservation Through Tokenization and Cross-Lingual Embeddings
+A lightweight, self-contained Python application for **English-to-Hindi** translation with input validation, long-text chunking, numeric/special-character handling, and UTF-8 Devanagari verification.
 
-### Languages
-English, Hindi, Gujarati and Marathi.
+## Features
+- **Local Lightweight Translation Engine (`src/translator.py`)**: Runs `Helsinki-NLP/opus-mt-en-hi` locally (offline-capable after first download).
+- **Input Validator & Chunker (`src/validator.py`)**: Rejects empty/whitespace-only/non-string inputs and splits long multi-sentence paragraphs cleanly before translation.
+- **Unicode Verification (`src/unicode_utils.py`)**: Verifies UTF-8 round-trip integrity, NFC normalization, Devanagari script range (`U+0900–U+097F`), and absence of corrupted/replacement characters.
+- **Streamlit UI (`app.py`)**: Interactive web interface with quick-test preset buttons for all 6 test scenarios and live session translation history.
+- **Automated `pytest` Suite (`tests/test_translation_suite.py`)**: Standalone test suite covering all 6 core test cases with zero external dataset dependencies.
 
-### Dataset
-- 30 parallel sentence sets
-- 120 sentences
-- 6 application domains
-- Independent linguistic validation: Pending
+## Project Structure
+```text
+.
+├── app.py                          # Streamlit web UI
+├── pyproject.toml                  # uv project & dependencies (Python 3.12)
+├── src/
+│   ├── __init__.py
+│   ├── translator.py               # Local MarianMT English -> Hindi engine
+│   ├── unicode_utils.py            # UTF-8 / NFC / Devanagari verification
+│   └── validator.py                # Input validation & sentence chunking
+└── tests/
+    └── test_translation_suite.py   # Pytest suite for Test Cases 1–6
+```
 
-### Tokenizers
-1. GPT-2 — Byte-level BPE
-2. mT5 — SentencePiece Unigram
-3. mBERT — WordPiece
+## Setup & Usage (with `uv`)
 
-### Embedding Models
-1. paraphrase-multilingual-MiniLM-L12-v2
-2. LaBSE
+```bash
+# 1. Install dependencies into .venv
+uv sync
 
-### Experiments
-- Token count, characters per token and bytes per token
-- Indic-language token premium
-- Monthly token cost estimation
-- Unusual tokenization inspection
-- Cross-lingual cosine similarity
-- Within-language non-matching similarity
-- English retrieval at Rank 1 and Rank 3
+# 2. Run the automated test suite (all 6 test cases)
+uv run pytest -v
 
-### Main Findings
-- mT5 achieved the lowest token premium across the three Indic languages.
-- LaBSE achieved 100% Rank 1 retrieval accuracy on 90 translated queries.
-- MiniLM achieved 93.33% overall Rank 1 retrieval accuracy.
+# 3. Launch the Streamlit UI
+uv run streamlit run app.py
+```
 
-### Limitations
-- Dataset contains only 30 parallel sentence sets.
-- Translation validation is pending.
-- Different-domain pairs are not guaranteed to be semantically unrelated.
-- Retrieval results are exploratory.
-- Selected languages differ from the original assignment specification.
-
-### Cost Assumption
-Illustrative rate: INR 100 per million input tokens.
-This is not a current provider price quotation.
-
-### Recommendation
-Use mT5 for token efficiency and LaBSE for cross-lingual retrieval
-in the tested pilot setting, subject to further validation.
+## Covered Test Cases
+1. **Valid Text Translation** — Translates standard English sentences into Devanagari Hindi.
+2. **Long Sentence Translation** — Splits multi-clause paragraphs into chunks to avoid model truncation.
+3. **Special Characters Handling** — Handles punctuation, currency symbols, and mixed symbols cleanly.
+4. **Empty Input Validation** — Rejects `""`, whitespace-only, `None`, and non-string inputs with `ValidationError`.
+5. **Numeric and Alphanumeric Input Handling** — Preserves pure numeric strings and retains numbers/codes inside translated sentences.
+6. **Unicode Language Rendering Verification** — Verifies valid UTF-8, NFC normalization, Devanagari block characters, and Indic font styling in the UI.

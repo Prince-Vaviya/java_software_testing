@@ -1,0 +1,23 @@
+[project]
+name = "en-hi-translator"
+version = "0.1.0"
+description = "English-to-Hindi Translator with Input Validation, Alphanumeric Preservation, and Unicode Verification"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "sacremoses>=0.1.1",
+    "sentencepiece>=0.2.0",
+    "streamlit>=1.40.0",
+    "torch>=2.4.0",
+    "transformers>=4.45.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
