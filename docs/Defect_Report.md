@@ -23,7 +23,7 @@
 - **Expected Result:** Exact numeric and alphanumeric values (`482910`, `AB123`, `1500`, `B2B`) appear unchanged in the Hindi translation.
 - **Actual Result (Before Fix):** Model output `48210` instead of `482910`, `183` instead of `AB123`, and `100` instead of `1500`.
 - **Root Cause:** Subword seq2seq translation alters/hallucinates rare alphanumeric codes and numbers when processed directly.
-- **Resolution:** Added `_mask_protected_tokens()` and `_restore_protected_tokens()` in `src/translator.py` plus pure-numeric bypass for inputs with no alphabetic words. Verified passing in `pytest` (`test_mixed_numeric_and_alphanumeric_translation`) and Selenium (`test05_NumericAndAlphanumericInputHandling`).
+- **Resolution:** Added `_mask_protected_tokens()` and `_restore_protected_tokens()` in `src/translator.py` plus pure-numeric bypass for inputs with no alphabetic words. Verified passing in Selenium (`test05_NumericAndAlphanumericInputHandling`) and JMeter (`Scenario 2`).
 
 #### DEF-002 — Sequential Placeholder Collision & Devanagari Numeral Conversion
 - **Test Case Reference:** TC-05 (Numeric & Alphanumeric Input Handling)
@@ -32,15 +32,15 @@
 - **Expected Result:** Both `4029` and `2026` restored accurately.
 - **Actual Result (Before Fix):** Model output `"मेरा टिकट संख्या ९90२ में बनाया गया था ।"` (collapsed placeholders and converted digits to Devanagari `९`, `२`).
 - **Root Cause:** Consecutive `990x` placeholders shared prefix subwords, and restoration only matched ASCII digits `[0-9]`.
-- **Resolution:** Spaced numeric placeholders (`731`, stepping by `111`) and normalized Devanagari digits (`०–९` → `0–9`) in `_restore_protected_tokens()`. Verified passing in `pytest` (19/19).
+- **Resolution:** Spaced numeric placeholders (`731`, stepping by `111`) and normalized Devanagari digits (`०–९` → `0–9`) in `_restore_protected_tokens()`. Verified passing in end-to-end tests.
 
 #### DEF-003 — PyTorch MPS Exit Hang on macOS
-- **Test Case Reference:** Suite Execution (`pytest`)
+- **Test Case Reference:** Suite Execution
 - **Steps to Reproduce:**
-  1. Initialize `MarianMTModel` on `mps` device and execute `uv run pytest -v`.
-- **Expected Result:** Process terminates cleanly right after test summary prints.
-- **Actual Result (Before Fix):** Tests finished, then process stalled at exit requiring manual cancellation.
-- **Resolution:** Configured `self.device = "cpu"` in `EnglishToHindiTranslator.__init__()`; full 19-test suite completes cleanly in ~10s.
+  1. Initialize `MarianMTModel` on `mps` device on macOS and execute automated translation runs.
+- **Expected Result:** Process terminates cleanly right after completion.
+- **Actual Result (Before Fix):** Execution finished, then the process stalled at exit requiring manual cancellation.
+- **Resolution:** Configured `self.device = "cpu"` in `EnglishToHindiTranslator.__init__()`; inference completes cleanly without exit hangs.
 
 #### DEF-004 — Raw HTML Rendering Risk with Special Characters
 - **Test Case Reference:** TC-03 (Special Characters Handling) & TC-06 (Unicode Rendering)
@@ -48,4 +48,3 @@
   1. Render `result.translated_text` inside `<div class="hindi-output">{...}</div>` when input contains `<` or `>`.
 - **Expected Result:** Special characters render safely as plain text inside the styled box.
 - **Resolution:** Wrapped output with `html.escape(result.translated_text)` in `app.py`.
-

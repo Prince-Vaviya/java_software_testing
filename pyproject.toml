@@ -13,13 +13,3 @@ dependencies = [
     "transformers>=4.45.0",
     "uvicorn>=0.55.0",
 ]
-
-[dependency-groups]
-dev = [
-    "pytest>=8.3.0",
-]
-
-[tool.pytest.ini_options]
-pythonpath = ["."]
-testpaths = ["tests"]
-

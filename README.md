@@ -1,4 +1,4 @@
-# English → Hindi Query Translator (Python App + Full STQA Testing Suite)
+# English → Hindi Query Translator (Python App + STQA Testing Suite)
 
 A Python **English-to-Hindi** query translator built with `uv`, Streamlit, FastAPI, and a local `Helsinki-NLP/opus-mt-en-hi` model—paired with a complete **STQA testing & CI/CD suite**.
 
@@ -23,8 +23,9 @@ A Python **English-to-Hindi** query translator built with `uv`, Streamlit, FastA
 ## Quick Commands
 
 ```bash
-# 1. Python locked unit & model tests (19 tests)
-uv run pytest -v
+# 1. Install Python & Node dependencies
+uv sync
+npm install
 
 # 2. Start Streamlit UI (port 8501) and FastAPI endpoint (port 8000)
 uv run streamlit run app.py

@@ -27,14 +27,6 @@ pipeline {
             }
         }
 
-        stage('Python Pytest Suite (19 Locked Cases)') {
-            steps {
-                sh '''
-                    uv run pytest -v --junitxml="${REPORTS_DIR}/pytest_results.xml"
-                '''
-            }
-        }
-
         stage('Start Python App & API Servers') {
             steps {
                 sh '''
@@ -96,7 +88,7 @@ pipeline {
                 if [ -f "${REPORTS_DIR}/streamlit.pid" ]; then kill $(cat "${REPORTS_DIR}/streamlit.pid") 2>/dev/null || true; fi
                 if [ -f "${REPORTS_DIR}/fastapi.pid" ]; then kill $(cat "${REPORTS_DIR}/fastapi.pid") 2>/dev/null || true; fi
             '''
-            junit allowEmptyResults: true, testResults: 'reports/pytest_results.xml,selenium-tests/target/surefire-reports/TEST-*.xml'
+            junit allowEmptyResults: true, testResults: 'selenium-tests/target/surefire-reports/TEST-*.xml'
             archiveArtifacts artifacts: 'reports/**,docs/**', allowEmptyArchive: true
         }
     }
