@@ -1,45 +1,41 @@
-# English → Hindi Query Translator
+# English → Hindi Query Translator (Python App + Full STQA Testing Suite)
 
-A lightweight, self-contained Python application for **English-to-Hindi** translation with input validation, long-text chunking, numeric/special-character handling, and UTF-8 Devanagari verification.
+A Python **English-to-Hindi** query translator built with `uv`, Streamlit, FastAPI, and a local `Helsinki-NLP/opus-mt-en-hi` model—paired with a complete **STQA testing & CI/CD suite**.
 
-## Features
-- **Local Lightweight Translation Engine (`src/translator.py`)**: Runs `Helsinki-NLP/opus-mt-en-hi` locally (offline-capable after first download).
-- **Input Validator & Chunker (`src/validator.py`)**: Rejects empty/whitespace-only/non-string inputs and splits long multi-sentence paragraphs cleanly before translation.
-- **Unicode Verification (`src/unicode_utils.py`)**: Verifies UTF-8 round-trip integrity, NFC normalization, Devanagari script range (`U+0900–U+097F`), and absence of corrupted/replacement characters.
-- **Streamlit UI (`app.py`)**: Interactive web interface with quick-test preset buttons for all 6 test scenarios and live session translation history.
-- **Automated `pytest` Suite (`tests/test_translation_suite.py`)**: Standalone test suite covering all 6 core test cases with zero external dataset dependencies.
+## Application Stack (100% Python)
+- **Core Modules (`src/`)**:
+  - `src/validator.py`: Fail-fast input validation (`ValidationError`) and sentence chunking (`max_chars=350`).
+  - `src/translator.py`: Local MarianMT translation with numeric/alphanumeric token preservation and `time.perf_counter()` latency tracking.
+  - `src/unicode_utils.py`: UTF-8 round-trip, NFC normalization, and Devanagari block (`U+0900–U+097F`) checks.
+- **Streamlit UI (`app.py`)**: Interactive web interface on port `8501` with 6 test presets and Session History.
+- **FastAPI Endpoint (`api.py`)**: REST endpoint on port `8000` (`GET /health`, `POST /translate`) for JMeter load testing.
 
-## Project Structure
-```text
-.
-├── app.py                          # Streamlit web UI
-├── pyproject.toml                  # uv project & dependencies (Python 3.12)
-├── src/
-│   ├── __init__.py
-│   ├── translator.py               # Local MarianMT English -> Hindi engine
-│   ├── unicode_utils.py            # UTF-8 / NFC / Devanagari verification
-│   └── validator.py                # Input validation & sentence chunking
-└── tests/
-    └── test_translation_suite.py   # Pytest suite for Test Cases 1–6
-```
+## STQA Deliverables
+1. **Java Selenium POM + 6 Critical Scenarios**: `selenium-tests/` (Maven + TestNG + Microsoft EdgeDriver)
+2. **1 Cypress E2E Scenario**: `cypress/e2e/translate.cy.js`
+3. **3 JMeter Load Test Scenarios**: `jmeter/translator_load_test.jmx`
+4. **Java Extent Reports**: `reports/ExtentReport.html` (`com.aventstack:extentreports`)
+5. **Screenshots & Logging**: `reports/screenshots/*.png` and `reports/selenium_execution.log`
+6. **Defect Report**: `docs/Defect_Report.md`
+7. **Traceability Matrix**: `docs/Traceability_Matrix.md`
+8. **Jenkins Pipeline**: `Jenkinsfile`
 
-## Setup & Usage (with `uv`)
+## Quick Commands
 
 ```bash
-# 1. Install dependencies into .venv
-uv sync
-
-# 2. Run the automated test suite (all 6 test cases)
+# 1. Python locked unit & model tests (19 tests)
 uv run pytest -v
 
-# 3. Launch the Streamlit UI
+# 2. Start Streamlit UI (port 8501) and FastAPI endpoint (port 8000)
 uv run streamlit run app.py
-```
+uv run uvicorn api:app --host 127.0.0.1 --port 8000
 
-## Covered Test Cases
-1. **Valid Text Translation** — Translates standard English sentences into Devanagari Hindi.
-2. **Long Sentence Translation** — Splits multi-clause paragraphs into chunks to avoid model truncation.
-3. **Special Characters Handling** — Handles punctuation, currency symbols, and mixed symbols cleanly.
-4. **Empty Input Validation** — Rejects `""`, whitespace-only, `None`, and non-string inputs with `ValidationError`.
-5. **Numeric and Alphanumeric Input Handling** — Preserves pure numeric strings and retains numbers/codes inside translated sentences.
-6. **Unicode Language Rendering Verification** — Verifies valid UTF-8, NFC normalization, Devanagari block characters, and Indic font styling in the UI.
+# 3. Run Java Selenium POM + Extent Reports (6 scenarios in Edge)
+cd selenium-tests && mvn test -Dapp.url=http://localhost:8501 -Dheadless=true
+
+# 4. Run Cypress (1 scenario)
+env -u ELECTRON_RUN_AS_NODE npx cypress run --browser edge --headless
+
+# 5. Run JMeter (3 load scenarios -> HTML dashboard)
+jmeter -n -t jmeter/translator_load_test.jmx -l reports/jmeter_results.jtl -e -o reports/jmeter_report
+```

@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="EnglishToHindiTranslatorSuite" verbose="1">
+    <test name="CriticalSixScenariosEdge">
+        <classes>
+            <class name="com.translator.tests.TranslatorTests"/>
+        </classes>
+    </test>
+</suite>
+

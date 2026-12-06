@@ -4,4 +4,8 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 .ruff_cache/
-
+node_modules/
+selenium-tests/target/
+reports/
+cypress/screenshots/
+cypress/videos/
